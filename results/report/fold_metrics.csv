@@ -1,0 +1,1529 @@
+fold,protocol,method,metric,value
+cv0,cv,LogReg (features),acc,0.5404255319148936
+cv0,cv,LogReg (features),macro_f1,0.4542156711241214
+cv0,cv,LogReg (features),family_acc,0.7148936170212766
+cv0,cv,LogReg (features),top3,0.8170212765957446
+cv0,cv,LogReg (features),brier,0.6653545981149596
+cv0,cv,LogReg (features),nll,1.870974096631482
+cv0,cv,LogReg (features),ece,0.2396623398395295
+cv0,cv,LogReg (features),aurc,0.30840544846528933
+cv0,cv,HistGB (features),acc,0.6808510638297872
+cv0,cv,HistGB (features),macro_f1,0.5394343597456922
+cv0,cv,HistGB (features),family_acc,0.7446808510638298
+cv0,cv,HistGB (features),top3,0.851063829787234
+cv0,cv,HistGB (features),brier,0.5523374034438423
+cv0,cv,HistGB (features),nll,2.0148815621161043
+cv0,cv,HistGB (features),ece,0.24456722005013962
+cv0,cv,HistGB (features),aurc,0.1459142308851016
+cv0,cv,RandForest (features),acc,0.7021276595744681
+cv0,cv,RandForest (features),macro_f1,0.5681877755977074
+cv0,cv,RandForest (features),family_acc,0.7957446808510639
+cv0,cv,RandForest (features),top3,0.8851063829787233
+cv0,cv,RandForest (features),brier,0.4832782033096927
+cv0,cv,RandForest (features),nll,1.1098279556050203
+cv0,cv,RandForest (features),ece,0.19202836879432625
+cv0,cv,RandForest (features),aurc,0.12464168046714333
+cv0,cv,kNN raw shape (z-norm),acc,0.3191489361702128
+cv0,cv,kNN raw shape (z-norm),macro_f1,0.2482555850660269
+cv0,cv,kNN raw shape (z-norm),family_acc,0.6510638297872341
+cv0,cv,kNN raw shape (z-norm),top3,0.5148936170212766
+cv0,cv,kNN raw shape (z-norm),brier,0.8801690119951181
+cv0,cv,kNN raw shape (z-norm),nll,2.953057067909604
+cv0,cv,kNN raw shape (z-norm),ece,0.1839229135874801
+cv0,cv,kNN raw shape (z-norm),aurc,0.5365778968755802
+cv0,cv,kNN raw scale,acc,0.42127659574468085
+cv0,cv,kNN raw scale,macro_f1,0.2937754907030238
+cv0,cv,kNN raw scale,family_acc,0.5404255319148936
+cv0,cv,kNN raw scale,top3,0.6510638297872341
+cv0,cv,kNN raw scale,brier,0.8509585823550042
+cv0,cv,kNN raw scale,nll,2.9021932557071626
+cv0,cv,kNN raw scale,ece,0.2359940297515452
+cv0,cv,kNN raw scale,aurc,0.4382223292243573
+cv0,cv,kNN features,acc,0.4595744680851064
+cv0,cv,kNN features,macro_f1,0.3683699712614027
+cv0,cv,kNN features,family_acc,0.6595744680851063
+cv0,cv,kNN features,top3,0.6638297872340425
+cv0,cv,kNN features,brier,0.7930596253163443
+cv0,cv,kNN features,nll,2.654718551619455
+cv0,cv,kNN features,ece,0.2546142660339774
+cv0,cv,kNN features,aurc,0.41461214700877824
+cv0,cv,Context only,acc,0.4425531914893617
+cv0,cv,Context only,macro_f1,0.244841711552931
+cv0,cv,Context only,family_acc,0.5531914893617021
+cv0,cv,Context only,top3,0.625531914893617
+cv0,cv,Context only,brier,0.7176953906150345
+cv0,cv,Context only,nll,2.084519802594536
+cv0,cv,Context only,ece,0.0750298503231495
+cv0,cv,Context only,aurc,0.32675837110368716
+cv0,cv,Majority class,acc,0.20425531914893616
+cv0,cv,Majority class,macro_f1,0.03083841953099904
+cv0,cv,Majority class,family_acc,0.4127659574468085
+cv0,cv,Majority class,top3,0.4553191489361702
+cv0,cv,Majority class,brier,0.8885176170212764
+cv0,cv,Majority class,nll,2.2953975568114564
+cv0,cv,Majority class,ece,0.026744680851063823
+cv0,cv,Majority class,aurc,0.4729946918303962
+cv0,cv,RG-RCA (full),acc,0.6085106382978723
+cv0,cv,RG-RCA (full),macro_f1,0.4917839086462792
+cv0,cv,RG-RCA (full),family_acc,0.6936170212765957
+cv0,cv,RG-RCA (full),top3,0.8340425531914893
+cv0,cv,RG-RCA (full),brier,0.5737004203540333
+cv0,cv,RG-RCA (full),nll,1.3873172998428345
+cv0,cv,RG-RCA (full),ece,0.4472108741942176
+cv0,cv,RG-RCA (full),aurc,0.41105325623034233
+cv0,cv,RG-RCA (full),P@1_cause,0.5234042553191489
+cv0,cv,RG-RCA (full),P@1_family,0.6042553191489362
+cv0,cv,RG-RCA (full),nDCG@1,0.5638297872340425
+cv0,cv,RG-RCA (full),P@5_cause,0.531063829787234
+cv0,cv,RG-RCA (full),P@5_family,0.617872340425532
+cv0,cv,RG-RCA (full),nDCG@5,0.5733629933876897
+cv0,cv,RG-RCA (full),P@10_cause,0.5285106382978724
+cv0,cv,RG-RCA (full),P@10_family,0.6204255319148936
+cv0,cv,RG-RCA (full),nDCG@10,0.5738358124284926
+cv0,cv,RG-RCA: shape-only (no scale-awareness),acc,0.4595744680851064
+cv0,cv,RG-RCA: shape-only (no scale-awareness),macro_f1,0.39134393863737
+cv0,cv,RG-RCA: shape-only (no scale-awareness),family_acc,0.6382978723404256
+cv0,cv,RG-RCA: shape-only (no scale-awareness),top3,0.7914893617021277
+cv0,cv,RG-RCA: shape-only (no scale-awareness),brier,0.6789008886769923
+cv0,cv,RG-RCA: shape-only (no scale-awareness),nll,1.5989582538604736
+cv0,cv,RG-RCA: shape-only (no scale-awareness),ece,0.23175243502502377
+cv0,cv,RG-RCA: shape-only (no scale-awareness),aurc,0.45654133953542464
+cv0,cv,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.3829787234042553
+cv0,cv,RG-RCA: shape-only (no scale-awareness),P@1_family,0.5914893617021276
+cv0,cv,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.48723404255319147
+cv0,cv,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.4034042553191489
+cv0,cv,RG-RCA: shape-only (no scale-awareness),P@5_family,0.6068085106382979
+cv0,cv,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.5022173534646681
+cv0,cv,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.3982978723404255
+cv0,cv,RG-RCA: shape-only (no scale-awareness),P@10_family,0.591063829787234
+cv0,cv,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.4960090240389826
+cv0,cv,RG-RCA: no channel interaction,acc,0.43829787234042555
+cv0,cv,RG-RCA: no channel interaction,macro_f1,0.33477366619779364
+cv0,cv,RG-RCA: no channel interaction,family_acc,0.6553191489361702
+cv0,cv,RG-RCA: no channel interaction,top3,0.6936170212765957
+cv0,cv,RG-RCA: no channel interaction,brier,0.720151586608083
+cv0,cv,RG-RCA: no channel interaction,nll,1.7611722946166992
+cv0,cv,RG-RCA: no channel interaction,ece,0.13229447292274116
+cv0,cv,RG-RCA: no channel interaction,aurc,0.3939035540989011
+cv0,cv,RG-RCA: no channel interaction,P@1_cause,0.3446808510638298
+cv0,cv,RG-RCA: no channel interaction,P@1_family,0.5702127659574469
+cv0,cv,RG-RCA: no channel interaction,nDCG@1,0.4574468085106383
+cv0,cv,RG-RCA: no channel interaction,P@5_cause,0.31659574468085105
+cv0,cv,RG-RCA: no channel interaction,P@5_family,0.5370212765957447
+cv0,cv,RG-RCA: no channel interaction,nDCG@5,0.43457238058324277
+cv0,cv,RG-RCA: no channel interaction,P@10_cause,0.3038297872340426
+cv0,cv,RG-RCA: no channel interaction,P@10_family,0.5285106382978724
+cv0,cv,RG-RCA: no channel interaction,nDCG@10,0.4246268870856028
+cv0,cv,RG-RCA: no text alignment,acc,0.6638297872340425
+cv0,cv,RG-RCA: no text alignment,macro_f1,0.5813373054849774
+cv0,cv,RG-RCA: no text alignment,family_acc,0.7148936170212766
+cv0,cv,RG-RCA: no text alignment,top3,0.8553191489361702
+cv0,cv,RG-RCA: no text alignment,brier,0.5222760829069801
+cv0,cv,RG-RCA: no text alignment,nll,1.2786808013916016
+cv0,cv,RG-RCA: no text alignment,ece,0.39350431795370117
+cv0,cv,RG-RCA: no text alignment,aurc,0.3919020869783553
+cv0,cv,RG-RCA: no text alignment,P@1_cause,0.6127659574468085
+cv0,cv,RG-RCA: no text alignment,P@1_family,0.6723404255319149
+cv0,cv,RG-RCA: no text alignment,nDCG@1,0.6425531914893617
+cv0,cv,RG-RCA: no text alignment,P@5_cause,0.625531914893617
+cv0,cv,RG-RCA: no text alignment,P@5_family,0.6851063829787234
+cv0,cv,RG-RCA: no text alignment,nDCG@5,0.6521919966445612
+cv0,cv,RG-RCA: no text alignment,P@10_cause,0.625531914893617
+cv0,cv,RG-RCA: no text alignment,P@10_family,0.6851063829787234
+cv0,cv,RG-RCA: no text alignment,nDCG@10,0.6531929069111504
+cv0,cv,RG-RCA: no hard negatives,acc,0.6042553191489362
+cv0,cv,RG-RCA: no hard negatives,macro_f1,0.49269126041861977
+cv0,cv,RG-RCA: no hard negatives,family_acc,0.676595744680851
+cv0,cv,RG-RCA: no hard negatives,top3,0.8425531914893617
+cv0,cv,RG-RCA: no hard negatives,brier,0.574427175891812
+cv0,cv,RG-RCA: no hard negatives,nll,1.3696650266647339
+cv0,cv,RG-RCA: no hard negatives,ece,0.31818627017944817
+cv0,cv,RG-RCA: no hard negatives,aurc,0.27827875983599754
+cv0,cv,RG-RCA: no hard negatives,P@1_cause,0.5446808510638298
+cv0,cv,RG-RCA: no hard negatives,P@1_family,0.6212765957446809
+cv0,cv,RG-RCA: no hard negatives,nDCG@1,0.5829787234042553
+cv0,cv,RG-RCA: no hard negatives,P@5_cause,0.5429787234042553
+cv0,cv,RG-RCA: no hard negatives,P@5_family,0.6153191489361702
+cv0,cv,RG-RCA: no hard negatives,nDCG@5,0.5798178811385041
+cv0,cv,RG-RCA: no hard negatives,P@10_cause,0.5382978723404256
+cv0,cv,RG-RCA: no hard negatives,P@10_family,0.6153191489361702
+cv0,cv,RG-RCA: no hard negatives,nDCG@10,0.5781384599110694
+cv0,cv,RG-RCA: vote only (no reader),acc,0.548936170212766
+cv0,cv,RG-RCA: vote only (no reader),macro_f1,0.44554927792028176
+cv0,cv,RG-RCA: vote only (no reader),family_acc,0.6340425531914894
+cv0,cv,RG-RCA: vote only (no reader),top3,0.7446808510638298
+cv0,cv,RG-RCA: vote only (no reader),brier,0.7946881193977345
+cv0,cv,RG-RCA: vote only (no reader),nll,2.7174347832567523
+cv0,cv,RG-RCA: vote only (no reader),ece,0.193964831308715
+cv0,cv,RG-RCA: vote only (no reader),aurc,0.27220874450603805
+cv0,cv,RG-RCA: vote only (no reader),P@1_cause,0.5234042553191489
+cv0,cv,RG-RCA: vote only (no reader),P@1_family,0.6042553191489362
+cv0,cv,RG-RCA: vote only (no reader),nDCG@1,0.5638297872340425
+cv0,cv,RG-RCA: vote only (no reader),P@5_cause,0.531063829787234
+cv0,cv,RG-RCA: vote only (no reader),P@5_family,0.617872340425532
+cv0,cv,RG-RCA: vote only (no reader),nDCG@5,0.5733629933876897
+cv0,cv,RG-RCA: vote only (no reader),P@10_cause,0.5285106382978724
+cv0,cv,RG-RCA: vote only (no reader),P@10_family,0.6204255319148936
+cv0,cv,RG-RCA: vote only (no reader),nDCG@10,0.5738358124284926
+cv0,cv,RG-RCA: no contradiction evidence,acc,0.5446808510638298
+cv0,cv,RG-RCA: no contradiction evidence,macro_f1,0.44278982782312165
+cv0,cv,RG-RCA: no contradiction evidence,family_acc,0.6510638297872341
+cv0,cv,RG-RCA: no contradiction evidence,top3,0.774468085106383
+cv0,cv,RG-RCA: no contradiction evidence,brier,0.616142961659846
+cv0,cv,RG-RCA: no contradiction evidence,nll,1.5189107656478882
+cv0,cv,RG-RCA: no contradiction evidence,ece,0.3151392792262596
+cv0,cv,RG-RCA: no contradiction evidence,aurc,0.418727158502497
+cv0,cv,RG-RCA: no contradiction evidence,P@1_cause,0.5234042553191489
+cv0,cv,RG-RCA: no contradiction evidence,P@1_family,0.6042553191489362
+cv0,cv,RG-RCA: no contradiction evidence,nDCG@1,0.5638297872340425
+cv0,cv,RG-RCA: no contradiction evidence,P@5_cause,0.531063829787234
+cv0,cv,RG-RCA: no contradiction evidence,P@5_family,0.617872340425532
+cv0,cv,RG-RCA: no contradiction evidence,nDCG@5,0.5733629933876897
+cv0,cv,RG-RCA: no contradiction evidence,P@10_cause,0.5285106382978724
+cv0,cv,RG-RCA: no contradiction evidence,P@10_family,0.6204255319148936
+cv0,cv,RG-RCA: no contradiction evidence,nDCG@10,0.5738358124284926
+cv0,cv,Direct classifier (same encoder),acc,0.3829787234042553
+cv0,cv,Direct classifier (same encoder),macro_f1,0.30283150369409556
+cv0,cv,Direct classifier (same encoder),family_acc,0.5702127659574469
+cv0,cv,Direct classifier (same encoder),top3,0.7531914893617021
+cv0,cv,Direct classifier (same encoder),brier,0.7767765158915947
+cv0,cv,Direct classifier (same encoder),nll,1.828181266784668
+cv0,cv,Direct classifier (same encoder),ece,0.2239043575652102
+cv0,cv,Direct classifier (same encoder),aurc,0.4234736160286832
+cv1,cv,LogReg (features),acc,0.7224489795918367
+cv1,cv,LogReg (features),macro_f1,0.6954846582293159
+cv1,cv,LogReg (features),family_acc,0.8081632653061225
+cv1,cv,LogReg (features),top3,0.889795918367347
+cv1,cv,LogReg (features),brier,0.44828300151668143
+cv1,cv,LogReg (features),nll,1.157483531042659
+cv1,cv,LogReg (features),ece,0.15089166413764563
+cv1,cv,LogReg (features),aurc,0.13227885760306168
+cv1,cv,HistGB (features),acc,0.6938775510204082
+cv1,cv,HistGB (features),macro_f1,0.6257191302145759
+cv1,cv,HistGB (features),family_acc,0.8122448979591836
+cv1,cv,HistGB (features),top3,0.9469387755102041
+cv1,cv,HistGB (features),brier,0.5258336824843037
+cv1,cv,HistGB (features),nll,1.5799867274207906
+cv1,cv,HistGB (features),ece,0.21842688410797917
+cv1,cv,HistGB (features),aurc,0.13870494084345866
+cv1,cv,RandForest (features),acc,0.7714285714285715
+cv1,cv,RandForest (features),macro_f1,0.7069787812581019
+cv1,cv,RandForest (features),family_acc,0.8448979591836735
+cv1,cv,RandForest (features),top3,0.9428571428571428
+cv1,cv,RandForest (features),brier,0.4136265759637188
+cv1,cv,RandForest (features),nll,0.9168079904712029
+cv1,cv,RandForest (features),ece,0.20032653061224484
+cv1,cv,RandForest (features),aurc,0.10214673578861908
+cv1,cv,kNN raw shape (z-norm),acc,0.4326530612244898
+cv1,cv,kNN raw shape (z-norm),macro_f1,0.2874269621952727
+cv1,cv,kNN raw shape (z-norm),family_acc,0.6489795918367347
+cv1,cv,kNN raw shape (z-norm),top3,0.6653061224489796
+cv1,cv,kNN raw shape (z-norm),brier,0.7423118764208821
+cv1,cv,kNN raw shape (z-norm),nll,2.2176921399978387
+cv1,cv,kNN raw shape (z-norm),ece,0.13818380705029043
+cv1,cv,kNN raw shape (z-norm),aurc,0.4100567802155071
+cv1,cv,kNN raw scale,acc,0.5714285714285714
+cv1,cv,kNN raw scale,macro_f1,0.39445815429255526
+cv1,cv,kNN raw scale,family_acc,0.6816326530612244
+cv1,cv,kNN raw scale,top3,0.8122448979591836
+cv1,cv,kNN raw scale,brier,0.6391398205113059
+cv1,cv,kNN raw scale,nll,1.957569003041462
+cv1,cv,kNN raw scale,ece,0.2175110900412386
+cv1,cv,kNN raw scale,aurc,0.20191037266569767
+cv1,cv,kNN features,acc,0.6244897959183674
+cv1,cv,kNN features,macro_f1,0.5365693559955363
+cv1,cv,kNN features,family_acc,0.7510204081632653
+cv1,cv,kNN features,top3,0.8
+cv1,cv,kNN features,brier,0.529283475175002
+cv1,cv,kNN features,nll,1.718709747551311
+cv1,cv,kNN features,ece,0.15127799619542326
+cv1,cv,kNN features,aurc,0.14733255715333696
+cv1,cv,Context only,acc,0.39183673469387753
+cv1,cv,Context only,macro_f1,0.22070543093270364
+cv1,cv,Context only,family_acc,0.6448979591836734
+cv1,cv,Context only,top3,0.6571428571428571
+cv1,cv,Context only,brier,0.7393882614816125
+cv1,cv,Context only,nll,2.0187387104798042
+cv1,cv,Context only,ece,0.12184752919236008
+cv1,cv,Context only,aurc,0.3867181695642635
+cv1,cv,Majority class,acc,0.19591836734693877
+cv1,cv,Majority class,macro_f1,0.029785913744958113
+cv1,cv,Majority class,family_acc,0.4163265306122449
+cv1,cv,Majority class,top3,0.4489795918367347
+cv1,cv,Majority class,brier,0.8902957840620177
+cv1,cv,Majority class,nll,2.2970313726328926
+cv1,cv,Majority class,ece,0.03741496598639463
+cv1,cv,Majority class,aurc,0.4863576564766254
+cv1,cv,RG-RCA (full),acc,0.726530612244898
+cv1,cv,RG-RCA (full),macro_f1,0.6885229487248121
+cv1,cv,RG-RCA (full),family_acc,0.8204081632653061
+cv1,cv,RG-RCA (full),top3,0.9346938775510204
+cv1,cv,RG-RCA (full),brier,0.3537575726756516
+cv1,cv,RG-RCA (full),nll,0.785355269908905
+cv1,cv,RG-RCA (full),ece,0.16816270029951905
+cv1,cv,RG-RCA (full),aurc,0.11024369713726383
+cv1,cv,RG-RCA (full),P@1_cause,0.7183673469387755
+cv1,cv,RG-RCA (full),P@1_family,0.8040816326530612
+cv1,cv,RG-RCA (full),nDCG@1,0.7612244897959184
+cv1,cv,RG-RCA (full),P@5_cause,0.7224489795918367
+cv1,cv,RG-RCA (full),P@5_family,0.8106122448979591
+cv1,cv,RG-RCA (full),nDCG@5,0.7667589775066642
+cv1,cv,RG-RCA (full),P@10_cause,0.7175510204081633
+cv1,cv,RG-RCA (full),P@10_family,0.8089795918367347
+cv1,cv,RG-RCA (full),nDCG@10,0.7641895498831461
+cv1,cv,RG-RCA: shape-only (no scale-awareness),acc,0.5836734693877551
+cv1,cv,RG-RCA: shape-only (no scale-awareness),macro_f1,0.486016884980995
+cv1,cv,RG-RCA: shape-only (no scale-awareness),family_acc,0.7510204081632653
+cv1,cv,RG-RCA: shape-only (no scale-awareness),top3,0.8816326530612245
+cv1,cv,RG-RCA: shape-only (no scale-awareness),brier,0.5144608280407034
+cv1,cv,RG-RCA: shape-only (no scale-awareness),nll,1.1574008464813232
+cv1,cv,RG-RCA: shape-only (no scale-awareness),ece,0.09715615318312068
+cv1,cv,RG-RCA: shape-only (no scale-awareness),aurc,0.3084259871011079
+cv1,cv,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.5877551020408164
+cv1,cv,RG-RCA: shape-only (no scale-awareness),P@1_family,0.7551020408163265
+cv1,cv,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.6714285714285714
+cv1,cv,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.5746938775510204
+cv1,cv,RG-RCA: shape-only (no scale-awareness),P@5_family,0.7395918367346939
+cv1,cv,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.6599077781554836
+cv1,cv,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.5693877551020409
+cv1,cv,RG-RCA: shape-only (no scale-awareness),P@10_family,0.7277551020408163
+cv1,cv,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.6529597603066226
+cv1,cv,RG-RCA: no channel interaction,acc,0.6244897959183674
+cv1,cv,RG-RCA: no channel interaction,macro_f1,0.5718972473051832
+cv1,cv,RG-RCA: no channel interaction,family_acc,0.7714285714285715
+cv1,cv,RG-RCA: no channel interaction,top3,0.9224489795918367
+cv1,cv,RG-RCA: no channel interaction,brier,0.5113463547131741
+cv1,cv,RG-RCA: no channel interaction,nll,1.079229712486267
+cv1,cv,RG-RCA: no channel interaction,ece,0.16360530604030643
+cv1,cv,RG-RCA: no channel interaction,aurc,0.2024699357320228
+cv1,cv,RG-RCA: no channel interaction,P@1_cause,0.563265306122449
+cv1,cv,RG-RCA: no channel interaction,P@1_family,0.7387755102040816
+cv1,cv,RG-RCA: no channel interaction,nDCG@1,0.6510204081632653
+cv1,cv,RG-RCA: no channel interaction,P@5_cause,0.5771428571428572
+cv1,cv,RG-RCA: no channel interaction,P@5_family,0.7338775510204082
+cv1,cv,RG-RCA: no channel interaction,nDCG@5,0.6547509922627879
+cv1,cv,RG-RCA: no channel interaction,P@10_cause,0.573469387755102
+cv1,cv,RG-RCA: no channel interaction,P@10_family,0.7314285714285714
+cv1,cv,RG-RCA: no channel interaction,nDCG@10,0.6529842522822688
+cv1,cv,RG-RCA: no text alignment,acc,0.673469387755102
+cv1,cv,RG-RCA: no text alignment,macro_f1,0.5953819838311817
+cv1,cv,RG-RCA: no text alignment,family_acc,0.7510204081632653
+cv1,cv,RG-RCA: no text alignment,top3,0.9142857142857143
+cv1,cv,RG-RCA: no text alignment,brier,0.4367441272461653
+cv1,cv,RG-RCA: no text alignment,nll,0.9590898156166077
+cv1,cv,RG-RCA: no text alignment,ece,0.13175185480021145
+cv1,cv,RG-RCA: no text alignment,aurc,0.16300681807098122
+cv1,cv,RG-RCA: no text alignment,P@1_cause,0.6530612244897959
+cv1,cv,RG-RCA: no text alignment,P@1_family,0.726530612244898
+cv1,cv,RG-RCA: no text alignment,nDCG@1,0.689795918367347
+cv1,cv,RG-RCA: no text alignment,P@5_cause,0.6489795918367347
+cv1,cv,RG-RCA: no text alignment,P@5_family,0.7436734693877551
+cv1,cv,RG-RCA: no text alignment,nDCG@5,0.6949256214001941
+cv1,cv,RG-RCA: no text alignment,P@10_cause,0.64
+cv1,cv,RG-RCA: no text alignment,P@10_family,0.743265306122449
+cv1,cv,RG-RCA: no text alignment,nDCG@10,0.6920572437692876
+cv1,cv,RG-RCA: no hard negatives,acc,0.7020408163265306
+cv1,cv,RG-RCA: no hard negatives,macro_f1,0.6713299133738951
+cv1,cv,RG-RCA: no hard negatives,family_acc,0.8040816326530612
+cv1,cv,RG-RCA: no hard negatives,top3,0.9142857142857143
+cv1,cv,RG-RCA: no hard negatives,brier,0.4089452324408633
+cv1,cv,RG-RCA: no hard negatives,nll,0.8883327841758728
+cv1,cv,RG-RCA: no hard negatives,ece,0.12463965243198924
+cv1,cv,RG-RCA: no hard negatives,aurc,0.1391988673322682
+cv1,cv,RG-RCA: no hard negatives,P@1_cause,0.6571428571428571
+cv1,cv,RG-RCA: no hard negatives,P@1_family,0.7673469387755102
+cv1,cv,RG-RCA: no hard negatives,nDCG@1,0.7122448979591837
+cv1,cv,RG-RCA: no hard negatives,P@5_cause,0.6653061224489796
+cv1,cv,RG-RCA: no hard negatives,P@5_family,0.7787755102040816
+cv1,cv,RG-RCA: no hard negatives,nDCG@5,0.7184714937049622
+cv1,cv,RG-RCA: no hard negatives,P@10_cause,0.6685714285714286
+cv1,cv,RG-RCA: no hard negatives,P@10_family,0.78
+cv1,cv,RG-RCA: no hard negatives,nDCG@10,0.7212881427156097
+cv1,cv,RG-RCA: vote only (no reader),acc,0.7306122448979592
+cv1,cv,RG-RCA: vote only (no reader),macro_f1,0.6932164785011566
+cv1,cv,RG-RCA: vote only (no reader),family_acc,0.8244897959183674
+cv1,cv,RG-RCA: vote only (no reader),top3,0.9142857142857143
+cv1,cv,RG-RCA: vote only (no reader),brier,0.39600327774957794
+cv1,cv,RG-RCA: vote only (no reader),nll,1.0387620219894353
+cv1,cv,RG-RCA: vote only (no reader),ece,0.08398352780957169
+cv1,cv,RG-RCA: vote only (no reader),aurc,0.08789505776546748
+cv1,cv,RG-RCA: vote only (no reader),P@1_cause,0.7183673469387755
+cv1,cv,RG-RCA: vote only (no reader),P@1_family,0.8040816326530612
+cv1,cv,RG-RCA: vote only (no reader),nDCG@1,0.7612244897959184
+cv1,cv,RG-RCA: vote only (no reader),P@5_cause,0.7224489795918367
+cv1,cv,RG-RCA: vote only (no reader),P@5_family,0.8106122448979591
+cv1,cv,RG-RCA: vote only (no reader),nDCG@5,0.7667589775066642
+cv1,cv,RG-RCA: vote only (no reader),P@10_cause,0.7175510204081633
+cv1,cv,RG-RCA: vote only (no reader),P@10_family,0.8089795918367347
+cv1,cv,RG-RCA: vote only (no reader),nDCG@10,0.7641895498831461
+cv1,cv,RG-RCA: no contradiction evidence,acc,0.7346938775510204
+cv1,cv,RG-RCA: no contradiction evidence,macro_f1,0.6957302742102777
+cv1,cv,RG-RCA: no contradiction evidence,family_acc,0.8204081632653061
+cv1,cv,RG-RCA: no contradiction evidence,top3,0.9306122448979591
+cv1,cv,RG-RCA: no contradiction evidence,brier,0.3680743758163669
+cv1,cv,RG-RCA: no contradiction evidence,nll,0.8376299142837524
+cv1,cv,RG-RCA: no contradiction evidence,ece,0.11756035339584223
+cv1,cv,RG-RCA: no contradiction evidence,aurc,0.1027855813938225
+cv1,cv,RG-RCA: no contradiction evidence,P@1_cause,0.7183673469387755
+cv1,cv,RG-RCA: no contradiction evidence,P@1_family,0.8040816326530612
+cv1,cv,RG-RCA: no contradiction evidence,nDCG@1,0.7612244897959184
+cv1,cv,RG-RCA: no contradiction evidence,P@5_cause,0.7224489795918367
+cv1,cv,RG-RCA: no contradiction evidence,P@5_family,0.8106122448979591
+cv1,cv,RG-RCA: no contradiction evidence,nDCG@5,0.7667589775066642
+cv1,cv,RG-RCA: no contradiction evidence,P@10_cause,0.7175510204081633
+cv1,cv,RG-RCA: no contradiction evidence,P@10_family,0.8089795918367347
+cv1,cv,RG-RCA: no contradiction evidence,nDCG@10,0.7641895498831461
+cv1,cv,Direct classifier (same encoder),acc,0.5591836734693878
+cv1,cv,Direct classifier (same encoder),macro_f1,0.46259955072500003
+cv1,cv,Direct classifier (same encoder),family_acc,0.7142857142857143
+cv1,cv,Direct classifier (same encoder),top3,0.8489795918367347
+cv1,cv,Direct classifier (same encoder),brier,0.5799724856194545
+cv1,cv,Direct classifier (same encoder),nll,1.325317144393921
+cv1,cv,Direct classifier (same encoder),ece,0.1574524424513992
+cv1,cv,Direct classifier (same encoder),aurc,0.22390094275834538
+cv2,cv,LogReg (features),acc,0.65
+cv2,cv,LogReg (features),macro_f1,0.5287443465811588
+cv2,cv,LogReg (features),family_acc,0.7269230769230769
+cv2,cv,LogReg (features),top3,0.8846153846153846
+cv2,cv,LogReg (features),brier,0.48043828385960086
+cv2,cv,LogReg (features),nll,1.1355395772479882
+cv2,cv,LogReg (features),ece,0.16960709072076358
+cv2,cv,LogReg (features),aurc,0.12704671368820508
+cv2,cv,HistGB (features),acc,0.6538461538461539
+cv2,cv,HistGB (features),macro_f1,0.5238319596241254
+cv2,cv,HistGB (features),family_acc,0.7384615384615385
+cv2,cv,HistGB (features),top3,0.8576923076923076
+cv2,cv,HistGB (features),brier,0.5385328357194545
+cv2,cv,HistGB (features),nll,1.5808815894616384
+cv2,cv,HistGB (features),ece,0.22909996537248828
+cv2,cv,HistGB (features),aurc,0.11636754766954943
+cv2,cv,RandForest (features),acc,0.6461538461538462
+cv2,cv,RandForest (features),macro_f1,0.5311171706612179
+cv2,cv,RandForest (features),family_acc,0.7307692307692307
+cv2,cv,RandForest (features),top3,0.8692307692307693
+cv2,cv,RandForest (features),brier,0.43602247863247867
+cv2,cv,RandForest (features),nll,1.0125926954162727
+cv2,cv,RandForest (features),ece,0.11260256410256411
+cv2,cv,RandForest (features),aurc,0.10833506074388284
+cv2,cv,kNN raw shape (z-norm),acc,0.47692307692307695
+cv2,cv,kNN raw shape (z-norm),macro_f1,0.33573605058134864
+cv2,cv,kNN raw shape (z-norm),family_acc,0.6846153846153846
+cv2,cv,kNN raw shape (z-norm),top3,0.7653846153846153
+cv2,cv,kNN raw shape (z-norm),brier,0.7038959385789522
+cv2,cv,kNN raw shape (z-norm),nll,2.0183694026157997
+cv2,cv,kNN raw shape (z-norm),ece,0.06919992002142912
+cv2,cv,kNN raw shape (z-norm),aurc,0.4042942779017228
+cv2,cv,kNN raw scale,acc,0.49615384615384617
+cv2,cv,kNN raw scale,macro_f1,0.32146128393952295
+cv2,cv,kNN raw scale,family_acc,0.5769230769230769
+cv2,cv,kNN raw scale,top3,0.6653846153846154
+cv2,cv,kNN raw scale,brier,0.6998409839268223
+cv2,cv,kNN raw scale,nll,2.4591708824620477
+cv2,cv,kNN raw scale,ece,0.24665953704883956
+cv2,cv,kNN raw scale,aurc,0.22405140590651818
+cv2,cv,kNN features,acc,0.6192307692307693
+cv2,cv,kNN features,macro_f1,0.46880187523622946
+cv2,cv,kNN features,family_acc,0.7
+cv2,cv,kNN features,top3,0.7692307692307693
+cv2,cv,kNN features,brier,0.5689990719437513
+cv2,cv,kNN features,nll,1.974516511693964
+cv2,cv,kNN features,ece,0.16263014226462655
+cv2,cv,kNN features,aurc,0.15558216684807927
+cv2,cv,Context only,acc,0.35384615384615387
+cv2,cv,Context only,macro_f1,0.13411033411033413
+cv2,cv,Context only,family_acc,0.46923076923076923
+cv2,cv,Context only,top3,0.49230769230769234
+cv2,cv,Context only,brier,0.7288170977993944
+cv2,cv,Context only,nll,2.4099603088952133
+cv2,cv,Context only,ece,0.1925599516584323
+cv2,cv,Context only,aurc,0.3504957271682766
+cv2,cv,Majority class,acc,0.27692307692307694
+cv2,cv,Majority class,macro_f1,0.03943044906900329
+cv2,cv,Majority class,family_acc,0.46923076923076923
+cv2,cv,Majority class,top3,0.47307692307692306
+cv2,cv,Majority class,brier,0.8736883629191321
+cv2,cv,Majority class,nll,2.2515046258579106
+cv2,cv,Majority class,ece,0.06461538461538466
+cv2,cv,Majority class,aurc,0.3688898191144564
+cv2,cv,RG-RCA (full),acc,0.6153846153846154
+cv2,cv,RG-RCA (full),macro_f1,0.5054354316542315
+cv2,cv,RG-RCA (full),family_acc,0.7038461538461539
+cv2,cv,RG-RCA (full),top3,0.8153846153846154
+cv2,cv,RG-RCA (full),brier,0.48363512539873593
+cv2,cv,RG-RCA (full),nll,1.1883234977722168
+cv2,cv,RG-RCA (full),ece,0.09204374267311122
+cv2,cv,RG-RCA (full),aurc,0.2796096489847657
+cv2,cv,RG-RCA (full),P@1_cause,0.5923076923076923
+cv2,cv,RG-RCA (full),P@1_family,0.6923076923076923
+cv2,cv,RG-RCA (full),nDCG@1,0.6423076923076924
+cv2,cv,RG-RCA (full),P@5_cause,0.5861538461538461
+cv2,cv,RG-RCA (full),P@5_family,0.6853846153846154
+cv2,cv,RG-RCA (full),nDCG@5,0.6378166813961257
+cv2,cv,RG-RCA (full),P@10_cause,0.5884615384615385
+cv2,cv,RG-RCA (full),P@10_family,0.6834615384615385
+cv2,cv,RG-RCA (full),nDCG@10,0.6372407728378033
+cv2,cv,RG-RCA: shape-only (no scale-awareness),acc,0.6076923076923076
+cv2,cv,RG-RCA: shape-only (no scale-awareness),macro_f1,0.44525605665045664
+cv2,cv,RG-RCA: shape-only (no scale-awareness),family_acc,0.7076923076923077
+cv2,cv,RG-RCA: shape-only (no scale-awareness),top3,0.8423076923076923
+cv2,cv,RG-RCA: shape-only (no scale-awareness),brier,0.5155187736298048
+cv2,cv,RG-RCA: shape-only (no scale-awareness),nll,1.2674602270126343
+cv2,cv,RG-RCA: shape-only (no scale-awareness),ece,0.15453470760264457
+cv2,cv,RG-RCA: shape-only (no scale-awareness),aurc,0.21125492222133674
+cv2,cv,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.5269230769230769
+cv2,cv,RG-RCA: shape-only (no scale-awareness),P@1_family,0.6076923076923076
+cv2,cv,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.5673076923076923
+cv2,cv,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.5184615384615384
+cv2,cv,RG-RCA: shape-only (no scale-awareness),P@5_family,0.6030769230769231
+cv2,cv,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.5638062907795093
+cv2,cv,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.5130769230769231
+cv2,cv,RG-RCA: shape-only (no scale-awareness),P@10_family,0.6007692307692307
+cv2,cv,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.5601338552189657
+cv2,cv,RG-RCA: no channel interaction,acc,0.573076923076923
+cv2,cv,RG-RCA: no channel interaction,macro_f1,0.4430403641410367
+cv2,cv,RG-RCA: no channel interaction,family_acc,0.6884615384615385
+cv2,cv,RG-RCA: no channel interaction,top3,0.7538461538461538
+cv2,cv,RG-RCA: no channel interaction,brier,0.5386404520871019
+cv2,cv,RG-RCA: no channel interaction,nll,1.3437025547027588
+cv2,cv,RG-RCA: no channel interaction,ece,0.09163988547122891
+cv2,cv,RG-RCA: no channel interaction,aurc,0.18076930127061125
+cv2,cv,RG-RCA: no channel interaction,P@1_cause,0.5846153846153846
+cv2,cv,RG-RCA: no channel interaction,P@1_family,0.6923076923076923
+cv2,cv,RG-RCA: no channel interaction,nDCG@1,0.6384615384615384
+cv2,cv,RG-RCA: no channel interaction,P@5_cause,0.5638461538461539
+cv2,cv,RG-RCA: no channel interaction,P@5_family,0.6684615384615384
+cv2,cv,RG-RCA: no channel interaction,nDCG@5,0.6211368621588516
+cv2,cv,RG-RCA: no channel interaction,P@10_cause,0.5557692307692308
+cv2,cv,RG-RCA: no channel interaction,P@10_family,0.6626923076923077
+cv2,cv,RG-RCA: no channel interaction,nDCG@10,0.6145032473704228
+cv2,cv,RG-RCA: no text alignment,acc,0.5846153846153846
+cv2,cv,RG-RCA: no text alignment,macro_f1,0.4611608572282963
+cv2,cv,RG-RCA: no text alignment,family_acc,0.6884615384615385
+cv2,cv,RG-RCA: no text alignment,top3,0.8461538461538461
+cv2,cv,RG-RCA: no text alignment,brier,0.5038954590032546
+cv2,cv,RG-RCA: no text alignment,nll,1.212921142578125
+cv2,cv,RG-RCA: no text alignment,ece,0.21209097520437148
+cv2,cv,RG-RCA: no text alignment,aurc,0.17400966777280966
+cv2,cv,RG-RCA: no text alignment,P@1_cause,0.5461538461538461
+cv2,cv,RG-RCA: no text alignment,P@1_family,0.6384615384615384
+cv2,cv,RG-RCA: no text alignment,nDCG@1,0.5923076923076923
+cv2,cv,RG-RCA: no text alignment,P@5_cause,0.5476923076923077
+cv2,cv,RG-RCA: no text alignment,P@5_family,0.6592307692307692
+cv2,cv,RG-RCA: no text alignment,nDCG@5,0.6017635461889879
+cv2,cv,RG-RCA: no text alignment,P@10_cause,0.5488461538461539
+cv2,cv,RG-RCA: no text alignment,P@10_family,0.661923076923077
+cv2,cv,RG-RCA: no text alignment,nDCG@10,0.6036304358990768
+cv2,cv,RG-RCA: no hard negatives,acc,0.5807692307692308
+cv2,cv,RG-RCA: no hard negatives,macro_f1,0.48562315928097155
+cv2,cv,RG-RCA: no hard negatives,family_acc,0.676923076923077
+cv2,cv,RG-RCA: no hard negatives,top3,0.8192307692307692
+cv2,cv,RG-RCA: no hard negatives,brier,0.5150321947812608
+cv2,cv,RG-RCA: no hard negatives,nll,1.2649012804031372
+cv2,cv,RG-RCA: no hard negatives,ece,0.1252551289697794
+cv2,cv,RG-RCA: no hard negatives,aurc,0.3336611029816169
+cv2,cv,RG-RCA: no hard negatives,P@1_cause,0.5692307692307692
+cv2,cv,RG-RCA: no hard negatives,P@1_family,0.6615384615384615
+cv2,cv,RG-RCA: no hard negatives,nDCG@1,0.6153846153846154
+cv2,cv,RG-RCA: no hard negatives,P@5_cause,0.563076923076923
+cv2,cv,RG-RCA: no hard negatives,P@5_family,0.6576923076923077
+cv2,cv,RG-RCA: no hard negatives,nDCG@5,0.612718070129388
+cv2,cv,RG-RCA: no hard negatives,P@10_cause,0.5515384615384615
+cv2,cv,RG-RCA: no hard negatives,P@10_family,0.6453846153846153
+cv2,cv,RG-RCA: no hard negatives,nDCG@10,0.6036913956426617
+cv2,cv,RG-RCA: vote only (no reader),acc,0.6
+cv2,cv,RG-RCA: vote only (no reader),macro_f1,0.49341597283032007
+cv2,cv,RG-RCA: vote only (no reader),family_acc,0.6923076923076923
+cv2,cv,RG-RCA: vote only (no reader),top3,0.7153846153846154
+cv2,cv,RG-RCA: vote only (no reader),brier,0.649486698803695
+cv2,cv,RG-RCA: vote only (no reader),nll,2.1521804078168856
+cv2,cv,RG-RCA: vote only (no reader),ece,0.12150845689127868
+cv2,cv,RG-RCA: vote only (no reader),aurc,0.20161067131117544
+cv2,cv,RG-RCA: vote only (no reader),P@1_cause,0.5923076923076923
+cv2,cv,RG-RCA: vote only (no reader),P@1_family,0.6923076923076923
+cv2,cv,RG-RCA: vote only (no reader),nDCG@1,0.6423076923076924
+cv2,cv,RG-RCA: vote only (no reader),P@5_cause,0.5861538461538461
+cv2,cv,RG-RCA: vote only (no reader),P@5_family,0.6853846153846154
+cv2,cv,RG-RCA: vote only (no reader),nDCG@5,0.6378166813961257
+cv2,cv,RG-RCA: vote only (no reader),P@10_cause,0.5884615384615385
+cv2,cv,RG-RCA: vote only (no reader),P@10_family,0.6834615384615385
+cv2,cv,RG-RCA: vote only (no reader),nDCG@10,0.6372407728378033
+cv2,cv,RG-RCA: no contradiction evidence,acc,0.5961538461538461
+cv2,cv,RG-RCA: no contradiction evidence,macro_f1,0.4860460268023293
+cv2,cv,RG-RCA: no contradiction evidence,family_acc,0.6884615384615385
+cv2,cv,RG-RCA: no contradiction evidence,top3,0.7846153846153846
+cv2,cv,RG-RCA: no contradiction evidence,brier,0.525012101061743
+cv2,cv,RG-RCA: no contradiction evidence,nll,1.3227565288543701
+cv2,cv,RG-RCA: no contradiction evidence,ece,0.16168642159451682
+cv2,cv,RG-RCA: no contradiction evidence,aurc,0.44210750380339847
+cv2,cv,RG-RCA: no contradiction evidence,P@1_cause,0.5923076923076923
+cv2,cv,RG-RCA: no contradiction evidence,P@1_family,0.6923076923076923
+cv2,cv,RG-RCA: no contradiction evidence,nDCG@1,0.6423076923076924
+cv2,cv,RG-RCA: no contradiction evidence,P@5_cause,0.5861538461538461
+cv2,cv,RG-RCA: no contradiction evidence,P@5_family,0.6853846153846154
+cv2,cv,RG-RCA: no contradiction evidence,nDCG@5,0.6378166813961257
+cv2,cv,RG-RCA: no contradiction evidence,P@10_cause,0.5884615384615385
+cv2,cv,RG-RCA: no contradiction evidence,P@10_family,0.6834615384615385
+cv2,cv,RG-RCA: no contradiction evidence,nDCG@10,0.6372407728378033
+cv2,cv,Direct classifier (same encoder),acc,0.5538461538461539
+cv2,cv,Direct classifier (same encoder),macro_f1,0.41958871372726
+cv2,cv,Direct classifier (same encoder),family_acc,0.6346153846153846
+cv2,cv,Direct classifier (same encoder),top3,0.6923076923076923
+cv2,cv,Direct classifier (same encoder),brier,0.6230339184910242
+cv2,cv,Direct classifier (same encoder),nll,1.6915146112442017
+cv2,cv,Direct classifier (same encoder),ece,0.18107392638921738
+cv2,cv,Direct classifier (same encoder),aurc,0.18498771198921243
+cv3,cv,LogReg (features),acc,0.6693877551020408
+cv3,cv,LogReg (features),macro_f1,0.6486364549332623
+cv3,cv,LogReg (features),family_acc,0.7755102040816326
+cv3,cv,LogReg (features),top3,0.9020408163265307
+cv3,cv,LogReg (features),brier,0.4736573478117856
+cv3,cv,LogReg (features),nll,1.3536682749412072
+cv3,cv,LogReg (features),ece,0.1928755182392743
+cv3,cv,LogReg (features),aurc,0.1271858483787871
+cv3,cv,HistGB (features),acc,0.7224489795918367
+cv3,cv,HistGB (features),macro_f1,0.7053683813107315
+cv3,cv,HistGB (features),family_acc,0.8326530612244898
+cv3,cv,HistGB (features),top3,0.9387755102040817
+cv3,cv,HistGB (features),brier,0.4613932495500201
+cv3,cv,HistGB (features),nll,1.4422256174723587
+cv3,cv,HistGB (features),ece,0.20364544113563812
+cv3,cv,HistGB (features),aurc,0.10835928519007586
+cv3,cv,RandForest (features),acc,0.6408163265306123
+cv3,cv,RandForest (features),macro_f1,0.599636974957172
+cv3,cv,RandForest (features),family_acc,0.7795918367346939
+cv3,cv,RandForest (features),top3,0.9306122448979591
+cv3,cv,RandForest (features),brier,0.43655963718820867
+cv3,cv,RandForest (features),nll,0.9289154619165584
+cv3,cv,RandForest (features),ece,0.10672108843537415
+cv3,cv,RandForest (features),aurc,0.15219401645717853
+cv3,cv,kNN raw shape (z-norm),acc,0.4122448979591837
+cv3,cv,kNN raw shape (z-norm),macro_f1,0.2769519859006378
+cv3,cv,kNN raw shape (z-norm),family_acc,0.6204081632653061
+cv3,cv,kNN raw shape (z-norm),top3,0.6775510204081633
+cv3,cv,kNN raw shape (z-norm),brier,0.7191908888220192
+cv3,cv,kNN raw shape (z-norm),nll,2.2041823877716853
+cv3,cv,kNN raw shape (z-norm),ece,0.1550586179349147
+cv3,cv,kNN raw shape (z-norm),aurc,0.33575196221433845
+cv3,cv,kNN raw scale,acc,0.5387755102040817
+cv3,cv,kNN raw scale,macro_f1,0.36171863471731486
+cv3,cv,kNN raw scale,family_acc,0.6244897959183674
+cv3,cv,kNN raw scale,top3,0.6653061224489796
+cv3,cv,kNN raw scale,brier,0.6979688072295425
+cv3,cv,kNN raw scale,nll,2.405166073879896
+cv3,cv,kNN raw scale,ece,0.22730087644888824
+cv3,cv,kNN raw scale,aurc,0.2307050920345591
+cv3,cv,kNN features,acc,0.6857142857142857
+cv3,cv,kNN features,macro_f1,0.6227893767594257
+cv3,cv,kNN features,family_acc,0.7428571428571429
+cv3,cv,kNN features,top3,0.8653061224489796
+cv3,cv,kNN features,brier,0.46522587224573264
+cv3,cv,kNN features,nll,1.332776547869969
+cv3,cv,kNN features,ece,0.1198535104541441
+cv3,cv,kNN features,aurc,0.1326943474951781
+cv3,cv,Context only,acc,0.40816326530612246
+cv3,cv,Context only,macro_f1,0.2566293293137204
+cv3,cv,Context only,family_acc,0.5591836734693878
+cv3,cv,Context only,top3,0.5673469387755102
+cv3,cv,Context only,brier,0.7072715403534844
+cv3,cv,Context only,nll,1.870071551746058
+cv3,cv,Context only,ece,0.16099176187904513
+cv3,cv,Context only,aurc,0.35487482043542584
+cv3,cv,Majority class,acc,0.20408163265306123
+cv3,cv,Majority class,macro_f1,0.030816640986132512
+cv3,cv,Majority class,family_acc,0.42448979591836733
+cv3,cv,Majority class,top3,0.43673469387755104
+cv3,cv,Majority class,brier,0.8891786552392613
+cv3,cv,Majority class,nll,2.2967127521178035
+cv3,cv,Majority class,ece,0.027231498660070047
+cv3,cv,Majority class,aurc,0.47320245609484657
+cv3,cv,RG-RCA (full),acc,0.636734693877551
+cv3,cv,RG-RCA (full),macro_f1,0.6079871187299021
+cv3,cv,RG-RCA (full),family_acc,0.7551020408163265
+cv3,cv,RG-RCA (full),top3,0.8857142857142857
+cv3,cv,RG-RCA (full),brier,0.4997330933068702
+cv3,cv,RG-RCA (full),nll,1.1587053537368774
+cv3,cv,RG-RCA (full),ece,0.3189339626716854
+cv3,cv,RG-RCA (full),aurc,0.4010587514269481
+cv3,cv,RG-RCA (full),P@1_cause,0.6489795918367347
+cv3,cv,RG-RCA (full),P@1_family,0.746938775510204
+cv3,cv,RG-RCA (full),nDCG@1,0.6979591836734694
+cv3,cv,RG-RCA (full),P@5_cause,0.6310204081632653
+cv3,cv,RG-RCA (full),P@5_family,0.7289795918367347
+cv3,cv,RG-RCA (full),nDCG@5,0.6829727133699007
+cv3,cv,RG-RCA (full),P@10_cause,0.6277551020408163
+cv3,cv,RG-RCA (full),P@10_family,0.726938775510204
+cv3,cv,RG-RCA (full),nDCG@10,0.6802583014391502
+cv3,cv,RG-RCA: shape-only (no scale-awareness),acc,0.6693877551020408
+cv3,cv,RG-RCA: shape-only (no scale-awareness),macro_f1,0.5914444259601438
+cv3,cv,RG-RCA: shape-only (no scale-awareness),family_acc,0.7918367346938775
+cv3,cv,RG-RCA: shape-only (no scale-awareness),top3,0.8857142857142857
+cv3,cv,RG-RCA: shape-only (no scale-awareness),brier,0.48077197101548924
+cv3,cv,RG-RCA: shape-only (no scale-awareness),nll,1.108731985092163
+cv3,cv,RG-RCA: shape-only (no scale-awareness),ece,0.16285174445119016
+cv3,cv,RG-RCA: shape-only (no scale-awareness),aurc,0.1454745273761931
+cv3,cv,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.6204081632653061
+cv3,cv,RG-RCA: shape-only (no scale-awareness),P@1_family,0.7714285714285715
+cv3,cv,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.6959183673469388
+cv3,cv,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.6048979591836735
+cv3,cv,RG-RCA: shape-only (no scale-awareness),P@5_family,0.7640816326530612
+cv3,cv,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.6846295372255508
+cv3,cv,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.5942857142857143
+cv3,cv,RG-RCA: shape-only (no scale-awareness),P@10_family,0.7526530612244898
+cv3,cv,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.6769750360190582
+cv3,cv,RG-RCA: no channel interaction,acc,0.6408163265306123
+cv3,cv,RG-RCA: no channel interaction,macro_f1,0.5363450086970822
+cv3,cv,RG-RCA: no channel interaction,family_acc,0.710204081632653
+cv3,cv,RG-RCA: no channel interaction,top3,0.8734693877551021
+cv3,cv,RG-RCA: no channel interaction,brier,0.5124001643471465
+cv3,cv,RG-RCA: no channel interaction,nll,1.1756435632705688
+cv3,cv,RG-RCA: no channel interaction,ece,0.16780215043367896
+cv3,cv,RG-RCA: no channel interaction,aurc,0.24910155623326657
+cv3,cv,RG-RCA: no channel interaction,P@1_cause,0.6163265306122448
+cv3,cv,RG-RCA: no channel interaction,P@1_family,0.726530612244898
+cv3,cv,RG-RCA: no channel interaction,nDCG@1,0.6714285714285714
+cv3,cv,RG-RCA: no channel interaction,P@5_cause,0.6318367346938776
+cv3,cv,RG-RCA: no channel interaction,P@5_family,0.7208163265306122
+cv3,cv,RG-RCA: no channel interaction,nDCG@5,0.6772226075432165
+cv3,cv,RG-RCA: no channel interaction,P@10_cause,0.6236734693877551
+cv3,cv,RG-RCA: no channel interaction,P@10_family,0.7069387755102041
+cv3,cv,RG-RCA: no channel interaction,nDCG@10,0.6690437570306615
+cv3,cv,RG-RCA: no text alignment,acc,0.6
+cv3,cv,RG-RCA: no text alignment,macro_f1,0.5189177594987621
+cv3,cv,RG-RCA: no text alignment,family_acc,0.7142857142857143
+cv3,cv,RG-RCA: no text alignment,top3,0.8816326530612245
+cv3,cv,RG-RCA: no text alignment,brier,0.5412783339180367
+cv3,cv,RG-RCA: no text alignment,nll,1.2633618116378784
+cv3,cv,RG-RCA: no text alignment,ece,0.30605934915847166
+cv3,cv,RG-RCA: no text alignment,aurc,0.4628790042890132
+cv3,cv,RG-RCA: no text alignment,P@1_cause,0.5959183673469388
+cv3,cv,RG-RCA: no text alignment,P@1_family,0.7020408163265306
+cv3,cv,RG-RCA: no text alignment,nDCG@1,0.6489795918367347
+cv3,cv,RG-RCA: no text alignment,P@5_cause,0.6171428571428571
+cv3,cv,RG-RCA: no text alignment,P@5_family,0.7240816326530612
+cv3,cv,RG-RCA: no text alignment,nDCG@5,0.6672927563753043
+cv3,cv,RG-RCA: no text alignment,P@10_cause,0.6138775510204082
+cv3,cv,RG-RCA: no text alignment,P@10_family,0.7257142857142858
+cv3,cv,RG-RCA: no text alignment,nDCG@10,0.6677377270498711
+cv3,cv,RG-RCA: no hard negatives,acc,0.6571428571428571
+cv3,cv,RG-RCA: no hard negatives,macro_f1,0.5932379783718583
+cv3,cv,RG-RCA: no hard negatives,family_acc,0.7224489795918367
+cv3,cv,RG-RCA: no hard negatives,top3,0.8653061224489796
+cv3,cv,RG-RCA: no hard negatives,brier,0.5176260020178481
+cv3,cv,RG-RCA: no hard negatives,nll,1.2095986604690552
+cv3,cv,RG-RCA: no hard negatives,ece,0.14127289369602258
+cv3,cv,RG-RCA: no hard negatives,aurc,0.28900799638469904
+cv3,cv,RG-RCA: no hard negatives,P@1_cause,0.6326530612244898
+cv3,cv,RG-RCA: no hard negatives,P@1_family,0.7306122448979592
+cv3,cv,RG-RCA: no hard negatives,nDCG@1,0.6816326530612244
+cv3,cv,RG-RCA: no hard negatives,P@5_cause,0.6334693877551021
+cv3,cv,RG-RCA: no hard negatives,P@5_family,0.7273469387755102
+cv3,cv,RG-RCA: no hard negatives,nDCG@5,0.6809176064689422
+cv3,cv,RG-RCA: no hard negatives,P@10_cause,0.6277551020408163
+cv3,cv,RG-RCA: no hard negatives,P@10_family,0.7220408163265306
+cv3,cv,RG-RCA: no hard negatives,nDCG@10,0.6769873045076038
+cv3,cv,RG-RCA: vote only (no reader),acc,0.6489795918367347
+cv3,cv,RG-RCA: vote only (no reader),macro_f1,0.622582910496278
+cv3,cv,RG-RCA: vote only (no reader),family_acc,0.7428571428571429
+cv3,cv,RG-RCA: vote only (no reader),top3,0.7836734693877551
+cv3,cv,RG-RCA: vote only (no reader),brier,0.6295541589093189
+cv3,cv,RG-RCA: vote only (no reader),nll,1.961166420945321
+cv3,cv,RG-RCA: vote only (no reader),ece,0.11813728719458365
+cv3,cv,RG-RCA: vote only (no reader),aurc,0.20637470045629866
+cv3,cv,RG-RCA: vote only (no reader),P@1_cause,0.6489795918367347
+cv3,cv,RG-RCA: vote only (no reader),P@1_family,0.746938775510204
+cv3,cv,RG-RCA: vote only (no reader),nDCG@1,0.6979591836734694
+cv3,cv,RG-RCA: vote only (no reader),P@5_cause,0.6310204081632653
+cv3,cv,RG-RCA: vote only (no reader),P@5_family,0.7289795918367347
+cv3,cv,RG-RCA: vote only (no reader),nDCG@5,0.6829727133699007
+cv3,cv,RG-RCA: vote only (no reader),P@10_cause,0.6277551020408163
+cv3,cv,RG-RCA: vote only (no reader),P@10_family,0.726938775510204
+cv3,cv,RG-RCA: vote only (no reader),nDCG@10,0.6802583014391502
+cv3,cv,RG-RCA: no contradiction evidence,acc,0.6571428571428571
+cv3,cv,RG-RCA: no contradiction evidence,macro_f1,0.6181156498201482
+cv3,cv,RG-RCA: no contradiction evidence,family_acc,0.746938775510204
+cv3,cv,RG-RCA: no contradiction evidence,top3,0.889795918367347
+cv3,cv,RG-RCA: no contradiction evidence,brier,0.5155511992748575
+cv3,cv,RG-RCA: no contradiction evidence,nll,1.216962456703186
+cv3,cv,RG-RCA: no contradiction evidence,ece,0.4424375594575869
+cv3,cv,RG-RCA: no contradiction evidence,aurc,0.3875392245225471
+cv3,cv,RG-RCA: no contradiction evidence,P@1_cause,0.6489795918367347
+cv3,cv,RG-RCA: no contradiction evidence,P@1_family,0.746938775510204
+cv3,cv,RG-RCA: no contradiction evidence,nDCG@1,0.6979591836734694
+cv3,cv,RG-RCA: no contradiction evidence,P@5_cause,0.6310204081632653
+cv3,cv,RG-RCA: no contradiction evidence,P@5_family,0.7289795918367347
+cv3,cv,RG-RCA: no contradiction evidence,nDCG@5,0.6829727133699007
+cv3,cv,RG-RCA: no contradiction evidence,P@10_cause,0.6277551020408163
+cv3,cv,RG-RCA: no contradiction evidence,P@10_family,0.726938775510204
+cv3,cv,RG-RCA: no contradiction evidence,nDCG@10,0.6802583014391502
+cv3,cv,Direct classifier (same encoder),acc,0.5918367346938775
+cv3,cv,Direct classifier (same encoder),macro_f1,0.48898617959768864
+cv3,cv,Direct classifier (same encoder),family_acc,0.7306122448979592
+cv3,cv,Direct classifier (same encoder),top3,0.8163265306122449
+cv3,cv,Direct classifier (same encoder),brier,0.6091599257592432
+cv3,cv,Direct classifier (same encoder),nll,1.5060564279556274
+cv3,cv,Direct classifier (same encoder),ece,0.1897740086730646
+cv3,cv,Direct classifier (same encoder),aurc,0.21791292609967208
+cv4,cv,LogReg (features),acc,0.596
+cv4,cv,LogReg (features),macro_f1,0.49211411553960027
+cv4,cv,LogReg (features),family_acc,0.668
+cv4,cv,LogReg (features),top3,0.788
+cv4,cv,LogReg (features),brier,0.6590367652245533
+cv4,cv,LogReg (features),nll,2.2007051807905733
+cv4,cv,LogReg (features),ece,0.2646414695978165
+cv4,cv,LogReg (features),aurc,0.22067438984673368
+cv4,cv,HistGB (features),acc,0.532
+cv4,cv,HistGB (features),macro_f1,0.4340232760896914
+cv4,cv,HistGB (features),family_acc,0.592
+cv4,cv,HistGB (features),top3,0.796
+cv4,cv,HistGB (features),brier,0.8206274365274887
+cv4,cv,HistGB (features),nll,2.939460752171354
+cv4,cv,HistGB (features),ece,0.39455644548576707
+cv4,cv,HistGB (features),aurc,0.21236776830142243
+cv4,cv,RandForest (features),acc,0.56
+cv4,cv,RandForest (features),macro_f1,0.4449496235592493
+cv4,cv,RandForest (features),family_acc,0.62
+cv4,cv,RandForest (features),top3,0.812
+cv4,cv,RandForest (features),brier,0.6051899555555555
+cv4,cv,RandForest (features),nll,1.4366489545629015
+cv4,cv,RandForest (features),ece,0.10373333333333334
+cv4,cv,RandForest (features),aurc,0.2550255071019901
+cv4,cv,kNN raw shape (z-norm),acc,0.34
+cv4,cv,kNN raw shape (z-norm),macro_f1,0.2272903369160054
+cv4,cv,kNN raw shape (z-norm),family_acc,0.528
+cv4,cv,kNN raw shape (z-norm),top3,0.588
+cv4,cv,kNN raw shape (z-norm),brier,0.8540943747316279
+cv4,cv,kNN raw shape (z-norm),nll,2.7856069333628968
+cv4,cv,kNN raw shape (z-norm),ece,0.18598366665111826
+cv4,cv,kNN raw shape (z-norm),aurc,0.5210055755488981
+cv4,cv,kNN raw scale,acc,0.456
+cv4,cv,kNN raw scale,macro_f1,0.27913640822153307
+cv4,cv,kNN raw scale,family_acc,0.544
+cv4,cv,kNN raw scale,top3,0.62
+cv4,cv,kNN raw scale,brier,0.8236154753781937
+cv4,cv,kNN raw scale,nll,3.0799249134016744
+cv4,cv,kNN raw scale,ece,0.2833057814658416
+cv4,cv,kNN raw scale,aurc,0.30185994912742303
+cv4,cv,kNN features,acc,0.48
+cv4,cv,kNN features,macro_f1,0.3370354823107644
+cv4,cv,kNN features,family_acc,0.556
+cv4,cv,kNN features,top3,0.668
+cv4,cv,kNN features,brier,0.7933845040302023
+cv4,cv,kNN features,nll,3.011942487751384
+cv4,cv,kNN features,ece,0.299580112298081
+cv4,cv,kNN features,aurc,0.26500240643630374
+cv4,cv,Context only,acc,0.308
+cv4,cv,Context only,macro_f1,0.14287637575308806
+cv4,cv,Context only,family_acc,0.524
+cv4,cv,Context only,top3,0.332
+cv4,cv,Context only,brier,0.7617960328830787
+cv4,cv,Context only,nll,2.4383446934310626
+cv4,cv,Context only,ece,0.13158380073308942
+cv4,cv,Context only,aurc,0.36853978103512564
+cv4,cv,Majority class,acc,0.244
+cv4,cv,Majority class,macro_f1,0.03566208710903245
+cv4,cv,Majority class,family_acc,0.456
+cv4,cv,Majority class,top3,0.464
+cv4,cv,Majority class,brier,0.8780968125950167
+cv4,cv,Majority class,nll,2.2589074689342756
+cv4,cv,Majority class,ece,0.022680203045685216
+cv4,cv,Majority class,aurc,0.41332361989867467
+cv4,cv,RG-RCA (full),acc,0.556
+cv4,cv,RG-RCA (full),macro_f1,0.43409379492940375
+cv4,cv,RG-RCA (full),family_acc,0.628
+cv4,cv,RG-RCA (full),top3,0.744
+cv4,cv,RG-RCA (full),brier,0.575436452733084
+cv4,cv,RG-RCA (full),nll,1.4366005659103394
+cv4,cv,RG-RCA (full),ece,0.19879291399121798
+cv4,cv,RG-RCA (full),aurc,0.26814811670755795
+cv4,cv,RG-RCA (full),P@1_cause,0.576
+cv4,cv,RG-RCA (full),P@1_family,0.664
+cv4,cv,RG-RCA (full),nDCG@1,0.62
+cv4,cv,RG-RCA (full),P@5_cause,0.56
+cv4,cv,RG-RCA (full),P@5_family,0.6472
+cv4,cv,RG-RCA (full),nDCG@5,0.6069700902584059
+cv4,cv,RG-RCA (full),P@10_cause,0.5568
+cv4,cv,RG-RCA (full),P@10_family,0.6436
+cv4,cv,RG-RCA (full),nDCG@10,0.6031094134835431
+cv4,cv,RG-RCA: shape-only (no scale-awareness),acc,0.488
+cv4,cv,RG-RCA: shape-only (no scale-awareness),macro_f1,0.37726375907544585
+cv4,cv,RG-RCA: shape-only (no scale-awareness),family_acc,0.564
+cv4,cv,RG-RCA: shape-only (no scale-awareness),top3,0.656
+cv4,cv,RG-RCA: shape-only (no scale-awareness),brier,0.631152484808671
+cv4,cv,RG-RCA: shape-only (no scale-awareness),nll,1.6057415008544922
+cv4,cv,RG-RCA: shape-only (no scale-awareness),ece,0.2452954822058866
+cv4,cv,RG-RCA: shape-only (no scale-awareness),aurc,0.49841370853540057
+cv4,cv,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.46
+cv4,cv,RG-RCA: shape-only (no scale-awareness),P@1_family,0.54
+cv4,cv,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.5
+cv4,cv,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.4264
+cv4,cv,RG-RCA: shape-only (no scale-awareness),P@5_family,0.5272
+cv4,cv,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.4819542030005294
+cv4,cv,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.4184
+cv4,cv,RG-RCA: shape-only (no scale-awareness),P@10_family,0.5236
+cv4,cv,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.4760073172079394
+cv4,cv,RG-RCA: no channel interaction,acc,0.516
+cv4,cv,RG-RCA: no channel interaction,macro_f1,0.4124592040449651
+cv4,cv,RG-RCA: no channel interaction,family_acc,0.568
+cv4,cv,RG-RCA: no channel interaction,top3,0.704
+cv4,cv,RG-RCA: no channel interaction,brier,0.6080830197983415
+cv4,cv,RG-RCA: no channel interaction,nll,1.4921621084213257
+cv4,cv,RG-RCA: no channel interaction,ece,0.11798553539591164
+cv4,cv,RG-RCA: no channel interaction,aurc,0.2444547092370038
+cv4,cv,RG-RCA: no channel interaction,P@1_cause,0.484
+cv4,cv,RG-RCA: no channel interaction,P@1_family,0.56
+cv4,cv,RG-RCA: no channel interaction,nDCG@1,0.522
+cv4,cv,RG-RCA: no channel interaction,P@5_cause,0.492
+cv4,cv,RG-RCA: no channel interaction,P@5_family,0.5696
+cv4,cv,RG-RCA: no channel interaction,nDCG@5,0.5304400529821539
+cv4,cv,RG-RCA: no channel interaction,P@10_cause,0.4916
+cv4,cv,RG-RCA: no channel interaction,P@10_family,0.5712
+cv4,cv,RG-RCA: no channel interaction,nDCG@10,0.5306992437469387
+cv4,cv,RG-RCA: no text alignment,acc,0.592
+cv4,cv,RG-RCA: no text alignment,macro_f1,0.4813139285059464
+cv4,cv,RG-RCA: no text alignment,family_acc,0.676
+cv4,cv,RG-RCA: no text alignment,top3,0.764
+cv4,cv,RG-RCA: no text alignment,brier,0.5602217582221772
+cv4,cv,RG-RCA: no text alignment,nll,1.395095705986023
+cv4,cv,RG-RCA: no text alignment,ece,0.3833885077903372
+cv4,cv,RG-RCA: no text alignment,aurc,0.4853067683376462
+cv4,cv,RG-RCA: no text alignment,P@1_cause,0.564
+cv4,cv,RG-RCA: no text alignment,P@1_family,0.66
+cv4,cv,RG-RCA: no text alignment,nDCG@1,0.612
+cv4,cv,RG-RCA: no text alignment,P@5_cause,0.5672
+cv4,cv,RG-RCA: no text alignment,P@5_family,0.6624
+cv4,cv,RG-RCA: no text alignment,nDCG@5,0.614830245331839
+cv4,cv,RG-RCA: no text alignment,P@10_cause,0.5632
+cv4,cv,RG-RCA: no text alignment,P@10_family,0.6588
+cv4,cv,RG-RCA: no text alignment,nDCG@10,0.6121180768971055
+cv4,cv,RG-RCA: no hard negatives,acc,0.584
+cv4,cv,RG-RCA: no hard negatives,macro_f1,0.4749138023252071
+cv4,cv,RG-RCA: no hard negatives,family_acc,0.644
+cv4,cv,RG-RCA: no hard negatives,top3,0.796
+cv4,cv,RG-RCA: no hard negatives,brier,0.5453266349133454
+cv4,cv,RG-RCA: no hard negatives,nll,1.309472680091858
+cv4,cv,RG-RCA: no hard negatives,ece,0.1367959009209481
+cv4,cv,RG-RCA: no hard negatives,aurc,0.24206881725789883
+cv4,cv,RG-RCA: no hard negatives,P@1_cause,0.58
+cv4,cv,RG-RCA: no hard negatives,P@1_family,0.644
+cv4,cv,RG-RCA: no hard negatives,nDCG@1,0.612
+cv4,cv,RG-RCA: no hard negatives,P@5_cause,0.5816
+cv4,cv,RG-RCA: no hard negatives,P@5_family,0.6488
+cv4,cv,RG-RCA: no hard negatives,nDCG@5,0.6166349750494322
+cv4,cv,RG-RCA: no hard negatives,P@10_cause,0.5748
+cv4,cv,RG-RCA: no hard negatives,P@10_family,0.6472
+cv4,cv,RG-RCA: no hard negatives,nDCG@10,0.6133845796402652
+cv4,cv,RG-RCA: vote only (no reader),acc,0.56
+cv4,cv,RG-RCA: vote only (no reader),macro_f1,0.4486910295261019
+cv4,cv,RG-RCA: vote only (no reader),family_acc,0.652
+cv4,cv,RG-RCA: vote only (no reader),top3,0.724
+cv4,cv,RG-RCA: vote only (no reader),brier,0.7583992124153699
+cv4,cv,RG-RCA: vote only (no reader),nll,2.632173350212577
+cv4,cv,RG-RCA: vote only (no reader),ece,0.09515005978827913
+cv4,cv,RG-RCA: vote only (no reader),aurc,0.2042862668959562
+cv4,cv,RG-RCA: vote only (no reader),P@1_cause,0.576
+cv4,cv,RG-RCA: vote only (no reader),P@1_family,0.664
+cv4,cv,RG-RCA: vote only (no reader),nDCG@1,0.62
+cv4,cv,RG-RCA: vote only (no reader),P@5_cause,0.56
+cv4,cv,RG-RCA: vote only (no reader),P@5_family,0.6472
+cv4,cv,RG-RCA: vote only (no reader),nDCG@5,0.6069700902584059
+cv4,cv,RG-RCA: vote only (no reader),P@10_cause,0.5568
+cv4,cv,RG-RCA: vote only (no reader),P@10_family,0.6436
+cv4,cv,RG-RCA: vote only (no reader),nDCG@10,0.6031094134835431
+cv4,cv,RG-RCA: no contradiction evidence,acc,0.56
+cv4,cv,RG-RCA: no contradiction evidence,macro_f1,0.45091232225330147
+cv4,cv,RG-RCA: no contradiction evidence,family_acc,0.644
+cv4,cv,RG-RCA: no contradiction evidence,top3,0.768
+cv4,cv,RG-RCA: no contradiction evidence,brier,0.594918927361444
+cv4,cv,RG-RCA: no contradiction evidence,nll,1.4772073030471802
+cv4,cv,RG-RCA: no contradiction evidence,ece,0.39700762629479525
+cv4,cv,RG-RCA: no contradiction evidence,aurc,0.5274524967163454
+cv4,cv,RG-RCA: no contradiction evidence,P@1_cause,0.576
+cv4,cv,RG-RCA: no contradiction evidence,P@1_family,0.664
+cv4,cv,RG-RCA: no contradiction evidence,nDCG@1,0.62
+cv4,cv,RG-RCA: no contradiction evidence,P@5_cause,0.56
+cv4,cv,RG-RCA: no contradiction evidence,P@5_family,0.6472
+cv4,cv,RG-RCA: no contradiction evidence,nDCG@5,0.6069700902584059
+cv4,cv,RG-RCA: no contradiction evidence,P@10_cause,0.5568
+cv4,cv,RG-RCA: no contradiction evidence,P@10_family,0.6436
+cv4,cv,RG-RCA: no contradiction evidence,nDCG@10,0.6031094134835431
+cv4,cv,Direct classifier (same encoder),acc,0.54
+cv4,cv,Direct classifier (same encoder),macro_f1,0.4499574245191839
+cv4,cv,Direct classifier (same encoder),family_acc,0.604
+cv4,cv,Direct classifier (same encoder),top3,0.7
+cv4,cv,Direct classifier (same encoder),brier,0.6496043758693211
+cv4,cv,Direct classifier (same encoder),nll,1.6832901239395142
+cv4,cv,Direct classifier (same encoder),ece,0.15880261051654818
+cv4,cv,Direct classifier (same encoder),aurc,0.2675197323071594
+lozo_A,lozo,LogReg (features),acc,0.32425742574257427
+lozo_A,lozo,LogReg (features),macro_f1,0.209618051267533
+lozo_A,lozo,LogReg (features),family_acc,0.5965346534653465
+lozo_A,lozo,LogReg (features),top3,0.6386138613861386
+lozo_A,lozo,LogReg (features),brier,1.121018107973818
+lozo_A,lozo,LogReg (features),nll,4.197824297693718
+lozo_A,lozo,LogReg (features),ece,0.4620026373627162
+lozo_A,lozo,LogReg (features),aurc,0.742007537784484
+lozo_A,lozo,HistGB (features),acc,0.28465346534653463
+lozo_A,lozo,HistGB (features),macro_f1,0.08406054957779095
+lozo_A,lozo,HistGB (features),family_acc,0.5148514851485149
+lozo_A,lozo,HistGB (features),top3,0.6212871287128713
+lozo_A,lozo,HistGB (features),brier,1.3822611839023686
+lozo_A,lozo,HistGB (features),nll,7.518696165541186
+lozo_A,lozo,HistGB (features),ece,0.6891888123038212
+lozo_A,lozo,HistGB (features),aurc,0.49192248393262644
+lozo_A,lozo,RandForest (features),acc,0.297029702970297
+lozo_A,lozo,RandForest (features),macro_f1,0.15100761500243481
+lozo_A,lozo,RandForest (features),family_acc,0.5321782178217822
+lozo_A,lozo,RandForest (features),top3,0.6534653465346535
+lozo_A,lozo,RandForest (features),brier,0.9476765126512652
+lozo_A,lozo,RandForest (features),nll,2.265168430216055
+lozo_A,lozo,RandForest (features),ece,0.339463696369637
+lozo_A,lozo,RandForest (features),aurc,0.6268028300727881
+lozo_A,lozo,kNN raw shape (z-norm),acc,0.3564356435643564
+lozo_A,lozo,kNN raw shape (z-norm),macro_f1,0.20646946968024601
+lozo_A,lozo,kNN raw shape (z-norm),family_acc,0.6188118811881188
+lozo_A,lozo,kNN raw shape (z-norm),top3,0.5693069306930693
+lozo_A,lozo,kNN raw shape (z-norm),brier,0.8788937223091378
+lozo_A,lozo,kNN raw shape (z-norm),nll,3.0778145835118904
+lozo_A,lozo,kNN raw shape (z-norm),ece,0.1526736607468861
+lozo_A,lozo,kNN raw shape (z-norm),aurc,0.5926844323915438
+lozo_A,lozo,kNN raw scale,acc,0.29455445544554454
+lozo_A,lozo,kNN raw scale,macro_f1,0.12008429281156556
+lozo_A,lozo,kNN raw scale,family_acc,0.5099009900990099
+lozo_A,lozo,kNN raw scale,top3,0.4603960396039604
+lozo_A,lozo,kNN raw scale,brier,1.2489184413967853
+lozo_A,lozo,kNN raw scale,nll,4.415776589660679
+lozo_A,lozo,kNN raw scale,ece,0.5777299463265884
+lozo_A,lozo,kNN raw scale,aurc,0.41160383673007184
+lozo_A,lozo,kNN features,acc,0.13613861386138615
+lozo_A,lozo,kNN features,macro_f1,0.17065135789612224
+lozo_A,lozo,kNN features,family_acc,0.4034653465346535
+lozo_A,lozo,kNN features,top3,0.3589108910891089
+lozo_A,lozo,kNN features,brier,1.3281686329284008
+lozo_A,lozo,kNN features,nll,4.916550405992879
+lozo_A,lozo,kNN features,ece,0.5799967018363607
+lozo_A,lozo,kNN features,aurc,0.8558581933216632
+lozo_A,lozo,Context only,acc,0.2301980198019802
+lozo_A,lozo,Context only,macro_f1,0.034022315712456556
+lozo_A,lozo,Context only,family_acc,0.49257425742574257
+lozo_A,lozo,Context only,top3,0.2995049504950495
+lozo_A,lozo,Context only,brier,0.9948241178866409
+lozo_A,lozo,Context only,nll,2.9306491147384364
+lozo_A,lozo,Context only,ece,0.446002194196871
+lozo_A,lozo,Context only,aurc,0.4326342119778161
+lozo_A,lozo,Majority class,acc,0.2301980198019802
+lozo_A,lozo,Majority class,macro_f1,0.034022315712456556
+lozo_A,lozo,Majority class,family_acc,0.49257425742574257
+lozo_A,lozo,Majority class,top3,0.38366336633663367
+lozo_A,lozo,Majority class,brier,0.8954143410535452
+lozo_A,lozo,Majority class,nll,2.345683705575102
+lozo_A,lozo,Majority class,ece,0.0063713050005361205
+lozo_A,lozo,Majority class,aurc,0.4326342119778161
+lozo_A,lozo,RG-RCA (full),acc,0.29207920792079206
+lozo_A,lozo,RG-RCA (full),macro_f1,0.13926581152228537
+lozo_A,lozo,RG-RCA (full),family_acc,0.5
+lozo_A,lozo,RG-RCA (full),top3,0.5445544554455446
+lozo_A,lozo,RG-RCA (full),brier,0.8327051356132872
+lozo_A,lozo,RG-RCA (full),nll,2.1572039127349854
+lozo_A,lozo,RG-RCA (full),ece,0.07290680861949536
+lozo_A,lozo,RG-RCA (full),aurc,0.5171312647099006
+lozo_A,lozo,RG-RCA (full),P@1_cause,0.3193069306930693
+lozo_A,lozo,RG-RCA (full),P@1_family,0.4975247524752475
+lozo_A,lozo,RG-RCA (full),nDCG@1,0.4084158415841584
+lozo_A,lozo,RG-RCA (full),P@5_cause,0.30643564356435643
+lozo_A,lozo,RG-RCA (full),P@5_family,0.4871287128712871
+lozo_A,lozo,RG-RCA (full),nDCG@5,0.3989977743416265
+lozo_A,lozo,RG-RCA (full),P@10_cause,0.2985148514851485
+lozo_A,lozo,RG-RCA (full),P@10_family,0.4858910891089109
+lozo_A,lozo,RG-RCA (full),nDCG@10,0.3950566521611868
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),acc,0.3712871287128713
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),macro_f1,0.25613566815777417
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),family_acc,0.6336633663366337
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),top3,0.6435643564356436
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),brier,0.8087292166357011
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),nll,1.9632060527801514
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),ece,0.2171353747716561
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),aurc,0.6170371443708592
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.25
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),P@1_family,0.5
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.375
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.23712871287128712
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),P@5_family,0.4985148514851485
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.3695265530962555
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.24158415841584158
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),P@10_family,0.4933168316831683
+lozo_A,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.3687695339206014
+lozo_A,lozo,RG-RCA: no channel interaction,acc,0.27970297029702973
+lozo_A,lozo,RG-RCA: no channel interaction,macro_f1,0.12269200585821026
+lozo_A,lozo,RG-RCA: no channel interaction,family_acc,0.47029702970297027
+lozo_A,lozo,RG-RCA: no channel interaction,top3,0.5396039603960396
+lozo_A,lozo,RG-RCA: no channel interaction,brier,0.8491046883865319
+lozo_A,lozo,RG-RCA: no channel interaction,nll,2.120687961578369
+lozo_A,lozo,RG-RCA: no channel interaction,ece,0.12446795480639926
+lozo_A,lozo,RG-RCA: no channel interaction,aurc,0.6412561068314226
+lozo_A,lozo,RG-RCA: no channel interaction,P@1_cause,0.2747524752475248
+lozo_A,lozo,RG-RCA: no channel interaction,P@1_family,0.45792079207920794
+lozo_A,lozo,RG-RCA: no channel interaction,nDCG@1,0.36633663366336633
+lozo_A,lozo,RG-RCA: no channel interaction,P@5_cause,0.28267326732673265
+lozo_A,lozo,RG-RCA: no channel interaction,P@5_family,0.4633663366336634
+lozo_A,lozo,RG-RCA: no channel interaction,nDCG@5,0.3715079356547203
+lozo_A,lozo,RG-RCA: no channel interaction,P@10_cause,0.2834158415841584
+lozo_A,lozo,RG-RCA: no channel interaction,P@10_family,0.471039603960396
+lozo_A,lozo,RG-RCA: no channel interaction,nDCG@10,0.3750362784083191
+lozo_A,lozo,RG-RCA: no text alignment,acc,0.31435643564356436
+lozo_A,lozo,RG-RCA: no text alignment,macro_f1,0.16779085566115784
+lozo_A,lozo,RG-RCA: no text alignment,family_acc,0.5371287128712872
+lozo_A,lozo,RG-RCA: no text alignment,top3,0.551980198019802
+lozo_A,lozo,RG-RCA: no text alignment,brier,0.8578342973301769
+lozo_A,lozo,RG-RCA: no text alignment,nll,2.1998281478881836
+lozo_A,lozo,RG-RCA: no text alignment,ece,0.21308358151868687
+lozo_A,lozo,RG-RCA: no text alignment,aurc,0.6496867008307192
+lozo_A,lozo,RG-RCA: no text alignment,P@1_cause,0.2995049504950495
+lozo_A,lozo,RG-RCA: no text alignment,P@1_family,0.5074257425742574
+lozo_A,lozo,RG-RCA: no text alignment,nDCG@1,0.4034653465346535
+lozo_A,lozo,RG-RCA: no text alignment,P@5_cause,0.3079207920792079
+lozo_A,lozo,RG-RCA: no text alignment,P@5_family,0.5158415841584159
+lozo_A,lozo,RG-RCA: no text alignment,nDCG@5,0.41013042949491285
+lozo_A,lozo,RG-RCA: no text alignment,P@10_cause,0.3037128712871287
+lozo_A,lozo,RG-RCA: no text alignment,P@10_family,0.5116336633663366
+lozo_A,lozo,RG-RCA: no text alignment,nDCG@10,0.407865742801816
+lozo_A,lozo,RG-RCA: no hard negatives,acc,0.30198019801980197
+lozo_A,lozo,RG-RCA: no hard negatives,macro_f1,0.15854745375661336
+lozo_A,lozo,RG-RCA: no hard negatives,family_acc,0.5420792079207921
+lozo_A,lozo,RG-RCA: no hard negatives,top3,0.5396039603960396
+lozo_A,lozo,RG-RCA: no hard negatives,brier,0.8432794205993783
+lozo_A,lozo,RG-RCA: no hard negatives,nll,2.115065336227417
+lozo_A,lozo,RG-RCA: no hard negatives,ece,0.18733782492788875
+lozo_A,lozo,RG-RCA: no hard negatives,aurc,0.5003250352608652
+lozo_A,lozo,RG-RCA: no hard negatives,P@1_cause,0.29455445544554454
+lozo_A,lozo,RG-RCA: no hard negatives,P@1_family,0.49504950495049505
+lozo_A,lozo,RG-RCA: no hard negatives,nDCG@1,0.3948019801980198
+lozo_A,lozo,RG-RCA: no hard negatives,P@5_cause,0.30346534653465346
+lozo_A,lozo,RG-RCA: no hard negatives,P@5_family,0.5064356435643564
+lozo_A,lozo,RG-RCA: no hard negatives,nDCG@5,0.4021197664077228
+lozo_A,lozo,RG-RCA: no hard negatives,P@10_cause,0.3074257425742574
+lozo_A,lozo,RG-RCA: no hard negatives,P@10_family,0.5096534653465347
+lozo_A,lozo,RG-RCA: no hard negatives,nDCG@10,0.405378092825525
+lozo_A,lozo,RG-RCA: vote only (no reader),acc,0.30445544554455445
+lozo_A,lozo,RG-RCA: vote only (no reader),macro_f1,0.1554983336424973
+lozo_A,lozo,RG-RCA: vote only (no reader),family_acc,0.4876237623762376
+lozo_A,lozo,RG-RCA: vote only (no reader),top3,0.42574257425742573
+lozo_A,lozo,RG-RCA: vote only (no reader),brier,1.190332548071706
+lozo_A,lozo,RG-RCA: vote only (no reader),nll,4.501330349245696
+lozo_A,lozo,RG-RCA: vote only (no reader),ece,0.11766085701570414
+lozo_A,lozo,RG-RCA: vote only (no reader),aurc,0.5595222950443287
+lozo_A,lozo,RG-RCA: vote only (no reader),P@1_cause,0.3193069306930693
+lozo_A,lozo,RG-RCA: vote only (no reader),P@1_family,0.4975247524752475
+lozo_A,lozo,RG-RCA: vote only (no reader),nDCG@1,0.4084158415841584
+lozo_A,lozo,RG-RCA: vote only (no reader),P@5_cause,0.30643564356435643
+lozo_A,lozo,RG-RCA: vote only (no reader),P@5_family,0.4871287128712871
+lozo_A,lozo,RG-RCA: vote only (no reader),nDCG@5,0.3989977743416265
+lozo_A,lozo,RG-RCA: vote only (no reader),P@10_cause,0.2985148514851485
+lozo_A,lozo,RG-RCA: vote only (no reader),P@10_family,0.4858910891089109
+lozo_A,lozo,RG-RCA: vote only (no reader),nDCG@10,0.3950566521611868
+lozo_A,lozo,RG-RCA: no contradiction evidence,acc,0.30445544554455445
+lozo_A,lozo,RG-RCA: no contradiction evidence,macro_f1,0.15193603023472535
+lozo_A,lozo,RG-RCA: no contradiction evidence,family_acc,0.4975247524752475
+lozo_A,lozo,RG-RCA: no contradiction evidence,top3,0.5
+lozo_A,lozo,RG-RCA: no contradiction evidence,brier,0.8486646801657401
+lozo_A,lozo,RG-RCA: no contradiction evidence,nll,2.2539806365966797
+lozo_A,lozo,RG-RCA: no contradiction evidence,ece,0.20530176428426467
+lozo_A,lozo,RG-RCA: no contradiction evidence,aurc,0.5306378191446894
+lozo_A,lozo,RG-RCA: no contradiction evidence,P@1_cause,0.3193069306930693
+lozo_A,lozo,RG-RCA: no contradiction evidence,P@1_family,0.4975247524752475
+lozo_A,lozo,RG-RCA: no contradiction evidence,nDCG@1,0.4084158415841584
+lozo_A,lozo,RG-RCA: no contradiction evidence,P@5_cause,0.30643564356435643
+lozo_A,lozo,RG-RCA: no contradiction evidence,P@5_family,0.4871287128712871
+lozo_A,lozo,RG-RCA: no contradiction evidence,nDCG@5,0.3989977743416265
+lozo_A,lozo,RG-RCA: no contradiction evidence,P@10_cause,0.2985148514851485
+lozo_A,lozo,RG-RCA: no contradiction evidence,P@10_family,0.4858910891089109
+lozo_A,lozo,RG-RCA: no contradiction evidence,nDCG@10,0.3950566521611868
+lozo_A,lozo,Direct classifier (same encoder),acc,0.10891089108910891
+lozo_A,lozo,Direct classifier (same encoder),macro_f1,0.1262808037435764
+lozo_A,lozo,Direct classifier (same encoder),family_acc,0.30445544554455445
+lozo_A,lozo,Direct classifier (same encoder),top3,0.5396039603960396
+lozo_A,lozo,Direct classifier (same encoder),brier,1.327795542518134
+lozo_A,lozo,Direct classifier (same encoder),nll,3.6165881156921387
+lozo_A,lozo,Direct classifier (same encoder),ece,0.5805784069222979
+lozo_A,lozo,Direct classifier (same encoder),aurc,0.9472455241493986
+lozo_B,lozo,LogReg (features),acc,0.656641604010025
+lozo_B,lozo,LogReg (features),macro_f1,0.5723541160620393
+lozo_B,lozo,LogReg (features),family_acc,0.7443609022556391
+lozo_B,lozo,LogReg (features),top3,0.8696741854636592
+lozo_B,lozo,LogReg (features),brier,0.5086673662427812
+lozo_B,lozo,LogReg (features),nll,1.2478011239304074
+lozo_B,lozo,LogReg (features),ece,0.09831151022648152
+lozo_B,lozo,LogReg (features),aurc,0.22070265513198822
+lozo_B,lozo,HistGB (features),acc,0.6942355889724311
+lozo_B,lozo,HistGB (features),macro_f1,0.6081003627330831
+lozo_B,lozo,HistGB (features),family_acc,0.7543859649122807
+lozo_B,lozo,HistGB (features),top3,0.8596491228070176
+lozo_B,lozo,HistGB (features),brier,0.49259464718729495
+lozo_B,lozo,HistGB (features),nll,1.4231458012105294
+lozo_B,lozo,HistGB (features),ece,0.185787492343718
+lozo_B,lozo,HistGB (features),aurc,0.13538926837771229
+lozo_B,lozo,RandForest (features),acc,0.656641604010025
+lozo_B,lozo,RandForest (features),macro_f1,0.5584117561226436
+lozo_B,lozo,RandForest (features),family_acc,0.7568922305764411
+lozo_B,lozo,RandForest (features),top3,0.87468671679198
+lozo_B,lozo,RandForest (features),brier,0.49273472570314675
+lozo_B,lozo,RandForest (features),nll,1.1275589823803807
+lozo_B,lozo,RandForest (features),ece,0.15364243943191314
+lozo_B,lozo,RandForest (features),aurc,0.15920407422396343
+lozo_B,lozo,kNN raw shape (z-norm),acc,0.37343358395989973
+lozo_B,lozo,kNN raw shape (z-norm),macro_f1,0.20878097710225837
+lozo_B,lozo,kNN raw shape (z-norm),family_acc,0.5889724310776943
+lozo_B,lozo,kNN raw shape (z-norm),top3,0.6491228070175439
+lozo_B,lozo,kNN raw shape (z-norm),brier,0.8135989248775322
+lozo_B,lozo,kNN raw shape (z-norm),nll,2.6327414031231666
+lozo_B,lozo,kNN raw shape (z-norm),ece,0.13086845212907974
+lozo_B,lozo,kNN raw shape (z-norm),aurc,0.4937457773433561
+lozo_B,lozo,kNN raw scale,acc,0.49122807017543857
+lozo_B,lozo,kNN raw scale,macro_f1,0.3093793903620174
+lozo_B,lozo,kNN raw scale,family_acc,0.568922305764411
+lozo_B,lozo,kNN raw scale,top3,0.706766917293233
+lozo_B,lozo,kNN raw scale,brier,0.7513242914219456
+lozo_B,lozo,kNN raw scale,nll,2.5333710922035397
+lozo_B,lozo,kNN raw scale,ece,0.2617027363254567
+lozo_B,lozo,kNN raw scale,aurc,0.26728727009060377
+lozo_B,lozo,kNN features,acc,0.5764411027568922
+lozo_B,lozo,kNN features,macro_f1,0.48623072575651166
+lozo_B,lozo,kNN features,family_acc,0.6741854636591479
+lozo_B,lozo,kNN features,top3,0.8020050125313283
+lozo_B,lozo,kNN features,brier,0.6341123584961299
+lozo_B,lozo,kNN features,nll,1.9633035810263244
+lozo_B,lozo,kNN features,ece,0.22693426906309644
+lozo_B,lozo,kNN features,aurc,0.21316443373152136
+lozo_B,lozo,Context only,acc,0.2631578947368421
+lozo_B,lozo,Context only,macro_f1,0.10321666092578363
+lozo_B,lozo,Context only,family_acc,0.3583959899749373
+lozo_B,lozo,Context only,top3,0.48872180451127817
+lozo_B,lozo,Context only,brier,0.7353551838458523
+lozo_B,lozo,Context only,nll,2.0532639451078496
+lozo_B,lozo,Context only,ece,0.17046663116542318
+lozo_B,lozo,Context only,aurc,0.407889876698332
+lozo_B,lozo,Majority class,acc,0.23558897243107768
+lozo_B,lozo,Majority class,macro_f1,0.03466715839940992
+lozo_B,lozo,Majority class,family_acc,0.37343358395989973
+lozo_B,lozo,Majority class,top3,0.3082706766917293
+lozo_B,lozo,Majority class,brier,0.9024242042688277
+lozo_B,lozo,Majority class,nll,2.394599341927396
+lozo_B,lozo,Majority class,ece,0.014297106402369503
+lozo_B,lozo,Majority class,aurc,0.4247837206735405
+lozo_B,lozo,RG-RCA (full),acc,0.47368421052631576
+lozo_B,lozo,RG-RCA (full),macro_f1,0.376307739525045
+lozo_B,lozo,RG-RCA (full),family_acc,0.606516290726817
+lozo_B,lozo,RG-RCA (full),top3,0.8245614035087719
+lozo_B,lozo,RG-RCA (full),brier,0.6671851244664941
+lozo_B,lozo,RG-RCA (full),nll,1.5970308780670166
+lozo_B,lozo,RG-RCA (full),ece,0.19891740956284495
+lozo_B,lozo,RG-RCA (full),aurc,0.26105290297861156
+lozo_B,lozo,RG-RCA (full),P@1_cause,0.5087719298245614
+lozo_B,lozo,RG-RCA (full),P@1_family,0.6516290726817042
+lozo_B,lozo,RG-RCA (full),nDCG@1,0.5802005012531328
+lozo_B,lozo,RG-RCA (full),P@5_cause,0.4731829573934837
+lozo_B,lozo,RG-RCA (full),P@5_family,0.5819548872180451
+lozo_B,lozo,RG-RCA (full),nDCG@5,0.5363932723319104
+lozo_B,lozo,RG-RCA (full),P@10_cause,0.4548872180451128
+lozo_B,lozo,RG-RCA (full),P@10_family,0.5586466165413534
+lozo_B,lozo,RG-RCA (full),nDCG@10,0.5188269484708213
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),acc,0.44110275689223055
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),macro_f1,0.29247973909921915
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),family_acc,0.581453634085213
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),top3,0.6791979949874687
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),brier,0.7550721354243308
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),nll,1.818252444267273
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),ece,0.12713069716102426
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),aurc,0.5049620727647086
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.17042606516290726
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),P@1_family,0.40350877192982454
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.2869674185463659
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.18696741854636592
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),P@5_family,0.3774436090225564
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.2851405878529883
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.1786967418546366
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),P@10_family,0.3619047619047619
+lozo_B,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.2759075401497383
+lozo_B,lozo,RG-RCA: no channel interaction,acc,0.46867167919799496
+lozo_B,lozo,RG-RCA: no channel interaction,macro_f1,0.34678144500984925
+lozo_B,lozo,RG-RCA: no channel interaction,family_acc,0.5639097744360902
+lozo_B,lozo,RG-RCA: no channel interaction,top3,0.7844611528822055
+lozo_B,lozo,RG-RCA: no channel interaction,brier,0.6403854915940922
+lozo_B,lozo,RG-RCA: no channel interaction,nll,1.5384125709533691
+lozo_B,lozo,RG-RCA: no channel interaction,ece,0.17413009236602942
+lozo_B,lozo,RG-RCA: no channel interaction,aurc,0.28210585755423195
+lozo_B,lozo,RG-RCA: no channel interaction,P@1_cause,0.44611528822055135
+lozo_B,lozo,RG-RCA: no channel interaction,P@1_family,0.5488721804511278
+lozo_B,lozo,RG-RCA: no channel interaction,nDCG@1,0.4974937343358396
+lozo_B,lozo,RG-RCA: no channel interaction,P@5_cause,0.46516290726817044
+lozo_B,lozo,RG-RCA: no channel interaction,P@5_family,0.5528822055137844
+lozo_B,lozo,RG-RCA: no channel interaction,nDCG@5,0.5084694539567568
+lozo_B,lozo,RG-RCA: no channel interaction,P@10_cause,0.45714285714285713
+lozo_B,lozo,RG-RCA: no channel interaction,P@10_family,0.5528822055137844
+lozo_B,lozo,RG-RCA: no channel interaction,nDCG@10,0.5060015372791827
+lozo_B,lozo,RG-RCA: no text alignment,acc,0.45614035087719296
+lozo_B,lozo,RG-RCA: no text alignment,macro_f1,0.3691809856590378
+lozo_B,lozo,RG-RCA: no text alignment,family_acc,0.6140350877192983
+lozo_B,lozo,RG-RCA: no text alignment,top3,0.8170426065162907
+lozo_B,lozo,RG-RCA: no text alignment,brier,0.665265671125083
+lozo_B,lozo,RG-RCA: no text alignment,nll,1.5667070150375366
+lozo_B,lozo,RG-RCA: no text alignment,ece,0.14462928936943084
+lozo_B,lozo,RG-RCA: no text alignment,aurc,0.3057387571524373
+lozo_B,lozo,RG-RCA: no text alignment,P@1_cause,0.45112781954887216
+lozo_B,lozo,RG-RCA: no text alignment,P@1_family,0.606516290726817
+lozo_B,lozo,RG-RCA: no text alignment,nDCG@1,0.5288220551378446
+lozo_B,lozo,RG-RCA: no text alignment,P@5_cause,0.44360902255639095
+lozo_B,lozo,RG-RCA: no text alignment,P@5_family,0.5774436090225564
+lozo_B,lozo,RG-RCA: no text alignment,nDCG@5,0.5132278294776177
+lozo_B,lozo,RG-RCA: no text alignment,P@10_cause,0.4370927318295739
+lozo_B,lozo,RG-RCA: no text alignment,P@10_family,0.5656641604010025
+lozo_B,lozo,RG-RCA: no text alignment,nDCG@10,0.506011915211219
+lozo_B,lozo,RG-RCA: no hard negatives,acc,0.5363408521303258
+lozo_B,lozo,RG-RCA: no hard negatives,macro_f1,0.43832826729357827
+lozo_B,lozo,RG-RCA: no hard negatives,family_acc,0.6591478696741855
+lozo_B,lozo,RG-RCA: no hard negatives,top3,0.8170426065162907
+lozo_B,lozo,RG-RCA: no hard negatives,brier,0.6401343939347749
+lozo_B,lozo,RG-RCA: no hard negatives,nll,1.51919424533844
+lozo_B,lozo,RG-RCA: no hard negatives,ece,0.2179950299681719
+lozo_B,lozo,RG-RCA: no hard negatives,aurc,0.24423225848445837
+lozo_B,lozo,RG-RCA: no hard negatives,P@1_cause,0.5238095238095238
+lozo_B,lozo,RG-RCA: no hard negatives,P@1_family,0.6340852130325815
+lozo_B,lozo,RG-RCA: no hard negatives,nDCG@1,0.5789473684210527
+lozo_B,lozo,RG-RCA: no hard negatives,P@5_cause,0.5052631578947369
+lozo_B,lozo,RG-RCA: no hard negatives,P@5_family,0.5914786967418546
+lozo_B,lozo,RG-RCA: no hard negatives,nDCG@5,0.5556937761863303
+lozo_B,lozo,RG-RCA: no hard negatives,P@10_cause,0.4849624060150376
+lozo_B,lozo,RG-RCA: no hard negatives,P@10_family,0.5726817042606517
+lozo_B,lozo,RG-RCA: no hard negatives,nDCG@10,0.5396199853434631
+lozo_B,lozo,RG-RCA: vote only (no reader),acc,0.47619047619047616
+lozo_B,lozo,RG-RCA: vote only (no reader),macro_f1,0.39137432168611225
+lozo_B,lozo,RG-RCA: vote only (no reader),family_acc,0.5889724310776943
+lozo_B,lozo,RG-RCA: vote only (no reader),top3,0.7794486215538847
+lozo_B,lozo,RG-RCA: vote only (no reader),brier,0.690143577887573
+lozo_B,lozo,RG-RCA: vote only (no reader),nll,2.007256463617933
+lozo_B,lozo,RG-RCA: vote only (no reader),ece,0.23737072371819623
+lozo_B,lozo,RG-RCA: vote only (no reader),aurc,0.28337684774537564
+lozo_B,lozo,RG-RCA: vote only (no reader),P@1_cause,0.5087719298245614
+lozo_B,lozo,RG-RCA: vote only (no reader),P@1_family,0.6516290726817042
+lozo_B,lozo,RG-RCA: vote only (no reader),nDCG@1,0.5802005012531328
+lozo_B,lozo,RG-RCA: vote only (no reader),P@5_cause,0.4731829573934837
+lozo_B,lozo,RG-RCA: vote only (no reader),P@5_family,0.5819548872180451
+lozo_B,lozo,RG-RCA: vote only (no reader),nDCG@5,0.5363932723319104
+lozo_B,lozo,RG-RCA: vote only (no reader),P@10_cause,0.4548872180451128
+lozo_B,lozo,RG-RCA: vote only (no reader),P@10_family,0.5586466165413534
+lozo_B,lozo,RG-RCA: vote only (no reader),nDCG@10,0.5188269484708213
+lozo_B,lozo,RG-RCA: no contradiction evidence,acc,0.42355889724310775
+lozo_B,lozo,RG-RCA: no contradiction evidence,macro_f1,0.3002863490765262
+lozo_B,lozo,RG-RCA: no contradiction evidence,family_acc,0.5463659147869674
+lozo_B,lozo,RG-RCA: no contradiction evidence,top3,0.6967418546365914
+lozo_B,lozo,RG-RCA: no contradiction evidence,brier,0.7050625898295625
+lozo_B,lozo,RG-RCA: no contradiction evidence,nll,1.7441966533660889
+lozo_B,lozo,RG-RCA: no contradiction evidence,ece,0.2070008753665413
+lozo_B,lozo,RG-RCA: no contradiction evidence,aurc,0.35025615145845124
+lozo_B,lozo,RG-RCA: no contradiction evidence,P@1_cause,0.5087719298245614
+lozo_B,lozo,RG-RCA: no contradiction evidence,P@1_family,0.6516290726817042
+lozo_B,lozo,RG-RCA: no contradiction evidence,nDCG@1,0.5802005012531328
+lozo_B,lozo,RG-RCA: no contradiction evidence,P@5_cause,0.4731829573934837
+lozo_B,lozo,RG-RCA: no contradiction evidence,P@5_family,0.5819548872180451
+lozo_B,lozo,RG-RCA: no contradiction evidence,nDCG@5,0.5363932723319104
+lozo_B,lozo,RG-RCA: no contradiction evidence,P@10_cause,0.4548872180451128
+lozo_B,lozo,RG-RCA: no contradiction evidence,P@10_family,0.5586466165413534
+lozo_B,lozo,RG-RCA: no contradiction evidence,nDCG@10,0.5188269484708213
+lozo_B,lozo,Direct classifier (same encoder),acc,0.5288220551378446
+lozo_B,lozo,Direct classifier (same encoder),macro_f1,0.4037263522307633
+lozo_B,lozo,Direct classifier (same encoder),family_acc,0.6491228070175439
+lozo_B,lozo,Direct classifier (same encoder),top3,0.6892230576441103
+lozo_B,lozo,Direct classifier (same encoder),brier,0.6768803192352005
+lozo_B,lozo,Direct classifier (same encoder),nll,1.9465185403823853
+lozo_B,lozo,Direct classifier (same encoder),ece,0.1024296229943297
+lozo_B,lozo,Direct classifier (same encoder),aurc,0.3351876576443099
+lozo_C,lozo,LogReg (features),acc,0.4027777777777778
+lozo_C,lozo,LogReg (features),macro_f1,0.3271054774154684
+lozo_C,lozo,LogReg (features),family_acc,0.4976851851851852
+lozo_C,lozo,LogReg (features),top3,0.8032407407407407
+lozo_C,lozo,LogReg (features),brier,0.8689173743314235
+lozo_C,lozo,LogReg (features),nll,2.2729698790310815
+lozo_C,lozo,LogReg (features),ece,0.3257059749836723
+lozo_C,lozo,LogReg (features),aurc,0.5434211037769013
+lozo_C,lozo,HistGB (features),acc,0.6203703703703703
+lozo_C,lozo,HistGB (features),macro_f1,0.4414785624610275
+lozo_C,lozo,HistGB (features),family_acc,0.7430555555555556
+lozo_C,lozo,HistGB (features),top3,0.8287037037037037
+lozo_C,lozo,HistGB (features),brier,0.6447885256538872
+lozo_C,lozo,HistGB (features),nll,2.159377779409114
+lozo_C,lozo,HistGB (features),ece,0.2657331202052171
+lozo_C,lozo,HistGB (features),aurc,0.24309749282111176
+lozo_C,lozo,RandForest (features),acc,0.5949074074074074
+lozo_C,lozo,RandForest (features),macro_f1,0.4465875006156098
+lozo_C,lozo,RandForest (features),family_acc,0.6712962962962963
+lozo_C,lozo,RandForest (features),top3,0.8773148148148148
+lozo_C,lozo,RandForest (features),brier,0.6211596193415637
+lozo_C,lozo,RandForest (features),nll,1.4002470224804915
+lozo_C,lozo,RandForest (features),ece,0.23618055555555553
+lozo_C,lozo,RandForest (features),aurc,0.336335208480357
+lozo_C,lozo,kNN raw shape (z-norm),acc,0.24768518518518517
+lozo_C,lozo,kNN raw shape (z-norm),macro_f1,0.1871291428548185
+lozo_C,lozo,kNN raw shape (z-norm),family_acc,0.5509259259259259
+lozo_C,lozo,kNN raw shape (z-norm),top3,0.4930555555555556
+lozo_C,lozo,kNN raw shape (z-norm),brier,0.9302219514312684
+lozo_C,lozo,kNN raw shape (z-norm),nll,3.366514869299858
+lozo_C,lozo,kNN raw shape (z-norm),ece,0.24175178322100555
+lozo_C,lozo,kNN raw shape (z-norm),aurc,0.6095071376451858
+lozo_C,lozo,kNN raw scale,acc,0.3958333333333333
+lozo_C,lozo,kNN raw scale,macro_f1,0.2912948535829684
+lozo_C,lozo,kNN raw scale,family_acc,0.5277777777777778
+lozo_C,lozo,kNN raw scale,top3,0.6342592592592593
+lozo_C,lozo,kNN raw scale,brier,0.8303189003946164
+lozo_C,lozo,kNN raw scale,nll,2.836433350192784
+lozo_C,lozo,kNN raw scale,ece,0.2143341488627113
+lozo_C,lozo,kNN raw scale,aurc,0.4542203815753711
+lozo_C,lozo,kNN features,acc,0.34953703703703703
+lozo_C,lozo,kNN features,macro_f1,0.3040017144821668
+lozo_C,lozo,kNN features,family_acc,0.5231481481481481
+lozo_C,lozo,kNN features,top3,0.6041666666666666
+lozo_C,lozo,kNN features,brier,0.9568100573091058
+lozo_C,lozo,kNN features,nll,3.121289027563347
+lozo_C,lozo,kNN features,ece,0.3370893402613411
+lozo_C,lozo,kNN features,aurc,0.584933506247979
+lozo_C,lozo,Context only,acc,0.3425925925925926
+lozo_C,lozo,Context only,macro_f1,0.1590879362625602
+lozo_C,lozo,Context only,family_acc,0.5763888888888888
+lozo_C,lozo,Context only,top3,0.4837962962962963
+lozo_C,lozo,Context only,brier,0.7398142850260898
+lozo_C,lozo,Context only,nll,2.0839448940975496
+lozo_C,lozo,Context only,ece,0.100501146512451
+lozo_C,lozo,Context only,aurc,0.41641162125607223
+lozo_C,lozo,Majority class,acc,0.21296296296296297
+lozo_C,lozo,Majority class,macro_f1,0.031922276197085354
+lozo_C,lozo,Majority class,family_acc,0.44212962962962965
+lozo_C,lozo,Majority class,top3,0.30092592592592593
+lozo_C,lozo,Majority class,brier,0.8999264238052005
+lozo_C,lozo,Majority class,nll,2.3636242022619873
+lozo_C,lozo,Majority class,ece,0.019913749365804173
+lozo_C,lozo,Majority class,aurc,0.4585695573679821
+lozo_C,lozo,RG-RCA (full),acc,0.42824074074074076
+lozo_C,lozo,RG-RCA (full),macro_f1,0.32156594253072507
+lozo_C,lozo,RG-RCA (full),family_acc,0.6550925925925926
+lozo_C,lozo,RG-RCA (full),top3,0.7268518518518519
+lozo_C,lozo,RG-RCA (full),brier,0.7433143872683853
+lozo_C,lozo,RG-RCA (full),nll,1.769962191581726
+lozo_C,lozo,RG-RCA (full),ece,0.2324837617213829
+lozo_C,lozo,RG-RCA (full),aurc,0.5339853691136658
+lozo_C,lozo,RG-RCA (full),P@1_cause,0.2962962962962963
+lozo_C,lozo,RG-RCA (full),P@1_family,0.48148148148148145
+lozo_C,lozo,RG-RCA (full),nDCG@1,0.3888888888888889
+lozo_C,lozo,RG-RCA (full),P@5_cause,0.30833333333333335
+lozo_C,lozo,RG-RCA (full),P@5_family,0.47175925925925927
+lozo_C,lozo,RG-RCA (full),nDCG@5,0.3892995495812813
+lozo_C,lozo,RG-RCA (full),P@10_cause,0.32175925925925924
+lozo_C,lozo,RG-RCA (full),P@10_family,0.4861111111111111
+lozo_C,lozo,RG-RCA (full),nDCG@10,0.398838884647578
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),acc,0.4166666666666667
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),macro_f1,0.292405759524566
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),family_acc,0.6666666666666666
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),top3,0.7037037037037037
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),brier,0.7614759836920082
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),nll,1.8421944379806519
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),ece,0.15300890257311378
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),aurc,0.5540337070824423
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),P@1_cause,0.2013888888888889
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),P@1_family,0.4375
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@1,0.3194444444444444
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),P@5_cause,0.17222222222222222
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),P@5_family,0.39444444444444443
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@5,0.290277436428666
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),P@10_cause,0.15138888888888888
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),P@10_family,0.37060185185185185
+lozo_C,lozo,RG-RCA: shape-only (no scale-awareness),nDCG@10,0.2724505823622181
+lozo_C,lozo,RG-RCA: no channel interaction,acc,0.3958333333333333
+lozo_C,lozo,RG-RCA: no channel interaction,macro_f1,0.2830858884454901
+lozo_C,lozo,RG-RCA: no channel interaction,family_acc,0.5416666666666666
+lozo_C,lozo,RG-RCA: no channel interaction,top3,0.7106481481481481
+lozo_C,lozo,RG-RCA: no channel interaction,brier,0.7478695793977976
+lozo_C,lozo,RG-RCA: no channel interaction,nll,1.8050217628479004
+lozo_C,lozo,RG-RCA: no channel interaction,ece,0.23111615196992027
+lozo_C,lozo,RG-RCA: no channel interaction,aurc,0.6875742163821074
+lozo_C,lozo,RG-RCA: no channel interaction,P@1_cause,0.3194444444444444
+lozo_C,lozo,RG-RCA: no channel interaction,P@1_family,0.4537037037037037
+lozo_C,lozo,RG-RCA: no channel interaction,nDCG@1,0.38657407407407407
+lozo_C,lozo,RG-RCA: no channel interaction,P@5_cause,0.3425925925925926
+lozo_C,lozo,RG-RCA: no channel interaction,P@5_family,0.4675925925925926
+lozo_C,lozo,RG-RCA: no channel interaction,nDCG@5,0.4010354909342861
+lozo_C,lozo,RG-RCA: no channel interaction,P@10_cause,0.35138888888888886
+lozo_C,lozo,RG-RCA: no channel interaction,P@10_family,0.47129629629629627
+lozo_C,lozo,RG-RCA: no channel interaction,nDCG@10,0.40675256004276794
+lozo_C,lozo,RG-RCA: no text alignment,acc,0.41203703703703703
+lozo_C,lozo,RG-RCA: no text alignment,macro_f1,0.3025270168301965
+lozo_C,lozo,RG-RCA: no text alignment,family_acc,0.6597222222222222
+lozo_C,lozo,RG-RCA: no text alignment,top3,0.7060185185185185
+lozo_C,lozo,RG-RCA: no text alignment,brier,0.7569413624823157
+lozo_C,lozo,RG-RCA: no text alignment,nll,1.8065546751022339
+lozo_C,lozo,RG-RCA: no text alignment,ece,0.23750574343941733
+lozo_C,lozo,RG-RCA: no text alignment,aurc,0.5464298067073428
+lozo_C,lozo,RG-RCA: no text alignment,P@1_cause,0.24768518518518517
+lozo_C,lozo,RG-RCA: no text alignment,P@1_family,0.4236111111111111
+lozo_C,lozo,RG-RCA: no text alignment,nDCG@1,0.33564814814814814
+lozo_C,lozo,RG-RCA: no text alignment,P@5_cause,0.27314814814814814
+lozo_C,lozo,RG-RCA: no text alignment,P@5_family,0.44537037037037036
+lozo_C,lozo,RG-RCA: no text alignment,nDCG@5,0.352603884285655
+lozo_C,lozo,RG-RCA: no text alignment,P@10_cause,0.2847222222222222
+lozo_C,lozo,RG-RCA: no text alignment,P@10_family,0.4513888888888889
+lozo_C,lozo,RG-RCA: no text alignment,nDCG@10,0.36082816560405634
+lozo_C,lozo,RG-RCA: no hard negatives,acc,0.43287037037037035
+lozo_C,lozo,RG-RCA: no hard negatives,macro_f1,0.3265665823429992
+lozo_C,lozo,RG-RCA: no hard negatives,family_acc,0.6689814814814815
+lozo_C,lozo,RG-RCA: no hard negatives,top3,0.6898148148148148
+lozo_C,lozo,RG-RCA: no hard negatives,brier,0.7321477815970197
+lozo_C,lozo,RG-RCA: no hard negatives,nll,1.7707984447479248
+lozo_C,lozo,RG-RCA: no hard negatives,ece,0.18295178821182184
+lozo_C,lozo,RG-RCA: no hard negatives,aurc,0.47212086526842423
+lozo_C,lozo,RG-RCA: no hard negatives,P@1_cause,0.2986111111111111
+lozo_C,lozo,RG-RCA: no hard negatives,P@1_family,0.4861111111111111
+lozo_C,lozo,RG-RCA: no hard negatives,nDCG@1,0.3923611111111111
+lozo_C,lozo,RG-RCA: no hard negatives,P@5_cause,0.3111111111111111
+lozo_C,lozo,RG-RCA: no hard negatives,P@5_family,0.4888888888888889
+lozo_C,lozo,RG-RCA: no hard negatives,nDCG@5,0.3984553793730688
+lozo_C,lozo,RG-RCA: no hard negatives,P@10_cause,0.3127314814814815
+lozo_C,lozo,RG-RCA: no hard negatives,P@10_family,0.49074074074074076
+lozo_C,lozo,RG-RCA: no hard negatives,nDCG@10,0.4001209113602308
+lozo_C,lozo,RG-RCA: vote only (no reader),acc,0.3194444444444444
+lozo_C,lozo,RG-RCA: vote only (no reader),macro_f1,0.22715936225806874
+lozo_C,lozo,RG-RCA: vote only (no reader),family_acc,0.4791666666666667
+lozo_C,lozo,RG-RCA: vote only (no reader),top3,0.5740740740740741
+lozo_C,lozo,RG-RCA: vote only (no reader),brier,0.9884443853250168
+lozo_C,lozo,RG-RCA: vote only (no reader),nll,3.3297659512278677
+lozo_C,lozo,RG-RCA: vote only (no reader),ece,0.15329477285980728
+lozo_C,lozo,RG-RCA: vote only (no reader),aurc,0.6198294139721836
+lozo_C,lozo,RG-RCA: vote only (no reader),P@1_cause,0.2962962962962963
+lozo_C,lozo,RG-RCA: vote only (no reader),P@1_family,0.48148148148148145
+lozo_C,lozo,RG-RCA: vote only (no reader),nDCG@1,0.3888888888888889
+lozo_C,lozo,RG-RCA: vote only (no reader),P@5_cause,0.30833333333333335
+lozo_C,lozo,RG-RCA: vote only (no reader),P@5_family,0.47175925925925927
+lozo_C,lozo,RG-RCA: vote only (no reader),nDCG@5,0.3892995495812813
+lozo_C,lozo,RG-RCA: vote only (no reader),P@10_cause,0.32175925925925924
+lozo_C,lozo,RG-RCA: vote only (no reader),P@10_family,0.4861111111111111
+lozo_C,lozo,RG-RCA: vote only (no reader),nDCG@10,0.398838884647578
+lozo_C,lozo,RG-RCA: no contradiction evidence,acc,0.3425925925925926
+lozo_C,lozo,RG-RCA: no contradiction evidence,macro_f1,0.2517766440937881
+lozo_C,lozo,RG-RCA: no contradiction evidence,family_acc,0.5509259259259259
+lozo_C,lozo,RG-RCA: no contradiction evidence,top3,0.6620370370370371
+lozo_C,lozo,RG-RCA: no contradiction evidence,brier,0.7909124465488228
+lozo_C,lozo,RG-RCA: no contradiction evidence,nll,1.9501806497573853
+lozo_C,lozo,RG-RCA: no contradiction evidence,ece,0.15089584907610817
+lozo_C,lozo,RG-RCA: no contradiction evidence,aurc,0.49365752546452296
+lozo_C,lozo,RG-RCA: no contradiction evidence,P@1_cause,0.2962962962962963
+lozo_C,lozo,RG-RCA: no contradiction evidence,P@1_family,0.48148148148148145
+lozo_C,lozo,RG-RCA: no contradiction evidence,nDCG@1,0.3888888888888889
+lozo_C,lozo,RG-RCA: no contradiction evidence,P@5_cause,0.30833333333333335
+lozo_C,lozo,RG-RCA: no contradiction evidence,P@5_family,0.47175925925925927
+lozo_C,lozo,RG-RCA: no contradiction evidence,nDCG@5,0.3892995495812813
+lozo_C,lozo,RG-RCA: no contradiction evidence,P@10_cause,0.32175925925925924
+lozo_C,lozo,RG-RCA: no contradiction evidence,P@10_family,0.4861111111111111
+lozo_C,lozo,RG-RCA: no contradiction evidence,nDCG@10,0.398838884647578
+lozo_C,lozo,Direct classifier (same encoder),acc,0.19212962962962962
+lozo_C,lozo,Direct classifier (same encoder),macro_f1,0.10280903950129834
+lozo_C,lozo,Direct classifier (same encoder),family_acc,0.2708333333333333
+lozo_C,lozo,Direct classifier (same encoder),top3,0.4351851851851852
+lozo_C,lozo,Direct classifier (same encoder),brier,0.8662746598882497
+lozo_C,lozo,Direct classifier (same encoder),nll,2.202780246734619
+lozo_C,lozo,Direct classifier (same encoder),ece,0.10346888795633008
+lozo_C,lozo,Direct classifier (same encoder),aurc,0.6851005094635769

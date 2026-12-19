@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Telecom RCA Workbench</title>
+    <link rel="stylesheet" href="/styles.css?v=1" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark">R</div>
+        <div>
+          <strong>Telemetry RCA</strong>
+          <span>Operator workbench</span>
+        </div>
+      </div>
+      <div class="status"><span id="memory-status"></span><span id="memory-label">Checking case memory</span></div>
+    </header>
+
+    <main>
+      <aside>
+        <div class="aside-heading">
+          <span>Incident input</span>
+          <small>Held-out data</small>
+        </div>
+        <label for="scenario">Held-out incident</label>
+        <select id="scenario"></select>
+        <div class="case-pagination">
+          <button id="previous-page" type="button" aria-label="Previous incident page">‹</button>
+          <small id="case-page"></small>
+          <button id="next-page" type="button" aria-label="Next incident page">›</button>
+        </div>
+
+        <label for="ticket">Incident notes</label>
+        <textarea id="ticket" rows="5"></textarea>
+
+        <button id="analyze" type="button">Analyze incident <span>→</span></button>
+
+        <div class="memory-card">
+          <small>CASE MEMORY</small>
+          <div><strong id="case-count">0</strong><span>held-out incidents</span></div>
+        </div>
+      </aside>
+
+      <section class="workspace">
+        <div class="section-heading">
+          <div>
+            <small>DIAGNOSTIC RESULT</small>
+            <h1 id="primary-cause">Select an incident</h1>
+          </div>
+          <div class="confidence">
+            <span>Calibrated confidence</span>
+            <strong id="confidence">—</strong>
+            <small id="action-label"></small>
+          </div>
+        </div>
+
+        <section class="explanation">
+          <small>EVIDENCE-GROUNDED SUMMARY</small>
+          <p id="explanation">Select a held-out incident to inspect its diagnosis.</p>
+        </section>
+
+        <div class="chart-card">
+          <div class="card-heading">
+            <div>
+              <strong>Live KPI window</strong>
+              <span>128 observations</span>
+            </div>
+            <div class="legend"><span></span> KPI traces · per-channel scale</div>
+          </div>
+          <div id="chart" class="chart"></div>
+          <div id="chart-legend" class="chart-legend"></div>
+        </div>
+
+        <div class="lower-grid">
+          <section class="panel evidence-panel">
+            <div class="panel-heading">
+              <strong>Evidence attribution</strong>
+              <span>Contributing KPIs</span>
+            </div>
+            <div id="evidence"></div>
+          </section>
+
+          <section class="panel cases-panel">
+            <div class="panel-heading">
+              <strong>Retrieved cases</strong>
+              <span>Top 5</span>
+            </div>
+            <div id="matches"></div>
+          </section>
+        </div>
+
+        <section class="remediation">
+          <div class="remediation-icon">✓</div>
+          <div>
+            <small>RECOMMENDED NEXT STEP</small>
+            <p id="remediation">Run analysis to suggest a troubleshooting action.</p>
+          </div>
+        </section>
+      </section>
+    </main>
+    <div id="alert" class="alert" role="alert" hidden></div>
+    <script src="/app.js?v=1"></script>
+  </body>
+</html>
